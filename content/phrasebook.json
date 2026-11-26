@@ -1,0 +1,37 @@
+{
+  "categories": [
+    {"name": "Essentials", "items": ["u1-01", "u1-02", "u1-03", "u1-04", "u1-13", "u1-14", "u1-15", "u1-16", "u1-21", "u1-12", "u1-24", "u1-19"]},
+    {"name": "Understanding", "items": ["u1-49", "u1-50", "u1-51", "u1-52", "u1-53", "u1-54", "u1-57", "u2-58", "u1-55"]},
+    {"name": "Introductions", "items": ["u1-07", "u1-11", "u1-08", "u1-25", "u1-26", "u1-27", "u1-29", "u1-31", "u1-33", "u2-01", "u2-02", "u2-04"]},
+    {"name": "Seniors & formal", "items": ["u1-38", "u1-39", "u1-40", "u1-41", "u1-42", "u1-44", "u1-48", "u3-42", "u3-43", "u3-44", "u3-45", "u3-48", "u3-41"]},
+    {"name": "Work & meetings", "items": ["u3-25", "u3-37", "u3-39", "u3-46", "u3-47", "u3-32", "u3-30", "u3-31", "u2-10", "u2-11", "u2-12"]},
+    {"name": "Small talk & cricket", "items": ["u2-38", "u2-40", "u2-41", "u2-45", "u2-46", "u2-48", "u2-50", "u2-55", "u2-52", "u2-60", "u2-36"]},
+    {"name": "Food & guest", "items": ["u2-25", "u2-27", "u2-28", "u4-15", "u4-16", "u4-18", "u4-20", "u4-21", "u4-22", "u4-25", "u4-27", "u4-49", "u4-51", "u4-54", "u4-41"]},
+    {"name": "Getting around", "items": ["u5-01", "u5-02", "u5-03", "u5-04", "u5-05", "u5-08", "u5-14", "u5-18", "u5-22", "u5-24", "u5-59", "u5-61"]},
+    {"name": "Shopping & money", "items": ["u5-40", "u5-41", "u5-42", "u5-44", "u5-45", "u5-47", "u5-48", "u5-49", "u5-51"]},
+    {"name": "Family & friends", "items": ["u6-16", "u6-17", "u6-18", "u6-22", "u6-23", "u6-24", "u6-52", "u6-61", "u6-62"]},
+    {"name": "Health & emergencies", "items": [
+      {"id": "pb-01", "r": "madad kijiye!", "e": "help!", "u": "مدد کیجیے!"},
+      {"id": "pb-02", "r": "doctor ko bulaiye", "e": "please call a doctor", "u": "ڈاکٹر کو بلائیے"},
+      {"id": "pb-03", "r": "meri tabiyat theek nahi hai", "e": "I'm not feeling well", "u": "میری طبیعت ٹھیک نہیں ہے"},
+      {"id": "pb-04", "r": "mujhe bukhaar hai", "e": "I have a fever", "u": "مجھے بخار ہے", "alt": ["mujhe bukhar hai"]},
+      {"id": "pb-05", "r": "pet kharaab hai", "e": "I have an upset stomach", "u": "پیٹ خراب ہے", "alt": ["pet kharab hai"]},
+      {"id": "pb-06", "r": "pharmacy kahan hai?", "e": "where is a pharmacy?", "u": "فارمیسی کہاں ہے؟"},
+      {"id": "pb-07", "r": "mujhe hospital jaana hai", "e": "I need to go to hospital", "u": "مجھے ہسپتال جانا ہے"},
+      {"id": "pb-08", "r": "police ko bulaiye", "e": "please call the police", "u": "پولیس کو بلائیے"},
+      {"id": "pb-09", "r": "mera phone kho gaya hai", "e": "I've lost my phone", "u": "میرا فون کھو گیا ہے"},
+      "u6-50"
+    ]},
+    {"name": "Practical", "items": [
+      {"id": "pb-10", "r": "washroom kahan hai?", "e": "where is the toilet?", "u": "واش روم کہاں ہے؟"},
+      {"id": "pb-11", "r": "WiFi ka password kya hai?", "e": "what's the WiFi password?", "u": "وائی فائی کا پاس ورڈ کیا ہے؟"},
+      {"id": "pb-12", "r": "mujhe phone charge karna hai", "e": "I need to charge my phone", "u": "مجھے فون چارج کرنا ہے"},
+      {"id": "pb-13", "r": "kya aap meri photo le sakte hain?", "e": "could you take my photo?", "u": "کیا آپ میری فوٹو لے سکتے ہیں؟"},
+      {"id": "pb-14", "r": "mujhe ek SIM chahiye", "e": "I need a SIM card", "u": "مجھے ایک سم چاہیے"},
+      {"id": "pb-15", "r": "namaaz ka waqt kab hai?", "e": "when is prayer time?", "u": "نماز کا وقت کب ہے؟", "alt": ["namaz ka waqt kab hai"]},
+      {"id": "pb-16", "r": "Eid mubarak!", "e": "happy Eid!", "u": "عید مبارک!"},
+      {"id": "pb-17", "r": "Jumma mubarak", "e": "blessed Friday (a common Friday greeting)", "u": "جمعہ مبارک"},
+      "u5-60", "u5-48"
+    ]}
+  ]
+}

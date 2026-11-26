@@ -1,0 +1,161 @@
+{
+  "id": "u5",
+  "n": 5,
+  "title": "Getting around",
+  "goal": "Directions, transport, numbers, money and shopping",
+  "color": "#1690D8",
+  "lessons": [
+    {
+      "id": "u5l1",
+      "title": "Directions",
+      "items": [
+        {"id": "u5-01", "r": "yeh jagah kahan hai?", "e": "where is this place?", "u": "یہ جگہ کہاں ہے؟"},
+        {"id": "u5-02", "r": "seedha jaiye", "e": "go straight", "u": "سیدھا جائیے", "alt": ["sidha jaiye"]},
+        {"id": "u5-03", "r": "daayen mudiye", "e": "turn right", "u": "دائیں مڑیے", "alt": ["dayen muriye", "daen mudiye", "dayen mudiye"]},
+        {"id": "u5-04", "r": "baayen mudiye", "e": "turn left", "u": "بائیں مڑیے", "alt": ["bayen muriye", "baen mudiye", "bayen mudiye"]},
+        {"id": "u5-05", "r": "yahan rokiye", "e": "please stop here", "u": "یہاں روکیے"},
+        {"id": "u5-06", "r": "qareeb hai", "e": "it's nearby", "u": "قریب ہے", "alt": ["kareeb hai", "qarib hai"]},
+        {"id": "u5-07", "r": "door hai", "e": "it's far", "u": "دور ہے"},
+        {"id": "u5-08", "r": "kitni door hai?", "e": "how far is it?", "u": "کتنی دور ہے؟"},
+        {"id": "u5-09", "r": "signal ke baad", "e": "after the traffic lights", "u": "سگنل کے بعد"},
+        {"id": "u5-10", "r": "aage", "e": "ahead / further on", "u": "آگے"},
+        {"id": "u5-11", "r": "peeche", "e": "behind / back", "u": "پیچھے", "alt": ["piche"]},
+        {"id": "u5-12", "r": "saamne", "e": "opposite / in front", "u": "سامنے", "alt": ["samne"]}
+      ]
+    },
+    {
+      "id": "u5l2",
+      "title": "Transport",
+      "items": [
+        {"id": "u5-13", "r": "rickshaw", "e": "auto-rickshaw", "u": "رکشہ"},
+        {"id": "u5-14", "r": "Clifton chalenge?", "e": "will you go to Clifton? (to a driver)", "u": "کلفٹن چلیں گے؟"},
+        {"id": "u5-15", "r": "kitne paise?", "e": "how much (money)?", "u": "کتنے پیسے؟"},
+        {"id": "u5-16", "r": "main Careem book karta hoon", "e": "I'll book a Careem", "u": "میں کریم بک کرتا ہوں", "v": "m", "note": "Careem and inDrive are the main ride apps in Karachi."},
+        {"id": "u5-17", "r": "gaari", "e": "car", "u": "گاڑی", "alt": ["gari", "gaadi"]},
+        {"id": "u5-18", "r": "thora aahista chalaiye", "e": "please drive a bit slower", "u": "تھوڑا آہستہ چلائیے", "alt": ["thoda ahista chalaiye"]},
+        {"id": "u5-19", "r": "traffic bohat hai", "e": "there's a lot of traffic", "u": "ٹریفک بہت ہے"},
+        {"id": "u5-20", "r": "hum kab tak pohnchenge?", "e": "when will we get there?", "u": "ہم کب تک پہنچیں گے؟", "alt": ["hum kab tak pahunchenge"]},
+        {"id": "u5-21", "r": "airport jaana hai", "e": "I need to go to the airport", "u": "ایئرپورٹ جانا ہے"},
+        {"id": "u5-22", "r": "yahan utaar dijiye", "e": "please drop me here", "u": "یہاں اتار دیجیے", "alt": ["yahan utar dijiye"]},
+        {"id": "u5-23", "r": "main hotel wapas ja raha hoon", "e": "I'm going back to the hotel", "u": "میں ہوٹل واپس جا رہا ہوں", "v": "m"},
+        {"id": "u5-24", "r": "location bhej dijiye", "e": "please send me the location", "u": "لوکیشن بھیج دیجیے"}
+      ]
+    },
+    {
+      "id": "u5l3",
+      "title": "Bigger numbers",
+      "items": [
+        {"id": "u5-25", "r": "pandrah", "e": "fifteen (15)", "u": "پندرہ", "alt": ["pandra"]},
+        {"id": "u5-26", "r": "bees", "e": "twenty (20)", "u": "بیس", "alt": ["bis"]},
+        {"id": "u5-27", "r": "pachees", "e": "twenty-five (25)", "u": "پچیس", "alt": ["pachis"]},
+        {"id": "u5-28", "r": "tees", "e": "thirty (30)", "u": "تیس"},
+        {"id": "u5-29", "r": "chaalees", "e": "forty (40)", "u": "چالیس", "alt": ["chalis"]},
+        {"id": "u5-30", "r": "pachaas", "e": "fifty (50)", "u": "پچاس", "alt": ["pachas"]},
+        {"id": "u5-31", "r": "saath", "e": "sixty (60)", "u": "ساٹھ", "note": "Careful: saat = 7, saath = 60 (and ke saath = with)."},
+        {"id": "u5-32", "r": "sattar", "e": "seventy (70)", "u": "ستر"},
+        {"id": "u5-33", "r": "assi", "e": "eighty (80)", "u": "اسی"},
+        {"id": "u5-34", "r": "nabbe", "e": "ninety (90)", "u": "نوے", "alt": ["nabay", "nawway"]},
+        {"id": "u5-35", "r": "sau", "e": "a hundred (100)", "u": "سو"},
+        {"id": "u5-36", "r": "hazaar", "e": "a thousand (1,000)", "u": "ہزار", "alt": ["hazar"]},
+        {"id": "u5-37", "r": "lakh", "e": "a hundred thousand (1,00,000)", "u": "لاکھ"},
+        {"id": "u5-38", "r": "dedh sau", "e": "a hundred and fifty (150)", "u": "ڈیڑھ سو", "alt": ["dhed sau", "derh sau"]},
+        {"id": "u5-39", "r": "dhaai sau", "e": "two hundred and fifty (250)", "u": "ڈھائی سو", "alt": ["dhai sau", "dhaee sau"]}
+      ]
+    },
+    {
+      "id": "u5l4",
+      "title": "Money & shopping",
+      "items": [
+        {"id": "u5-40", "r": "yeh kitne ka hai?", "e": "how much is this?", "u": "یہ کتنے کا ہے؟"},
+        {"id": "u5-41", "r": "yeh kitne ki hai?", "e": "how much is this? (feminine item)", "u": "یہ کتنے کی ہے؟"},
+        {"id": "u5-42", "r": "bohat mehnga hai", "e": "it's very expensive", "u": "بہت مہنگا ہے", "alt": ["bohat mehanga hai"]},
+        {"id": "u5-43", "r": "sasta", "e": "cheap", "u": "سستا"},
+        {"id": "u5-44", "r": "thora kam karein", "e": "please lower the price a little", "u": "تھوڑا کم کریں", "alt": ["thoda kam karein", "thora kam karen"]},
+        {"id": "u5-45", "r": "aakhri qeemat?", "e": "final price?", "u": "آخری قیمت؟", "alt": ["akhri qeemat", "aakhri keemat"]},
+        {"id": "u5-46", "r": "paanch sau rupay", "e": "five hundred rupees", "u": "پانچ سو روپے", "alt": ["panch sau rupaye", "paanch sau rupee"]},
+        {"id": "u5-47", "r": "card chalega?", "e": "do you take card? (lit. will card work?)", "u": "کارڈ چلے گا؟"},
+        {"id": "u5-48", "r": "cash nahi hai", "e": "I don't have cash", "u": "کیش نہیں ہے"},
+        {"id": "u5-49", "r": "main yeh le loonga", "e": "I'll take this", "u": "میں یہ لے لوں گا", "v": "m", "alt": ["main yeh le lunga"]},
+        {"id": "u5-50", "r": "koi aur rang hai?", "e": "is there another colour?", "u": "کوئی اور رنگ ہے؟"},
+        {"id": "u5-51", "r": "sirf dekh raha hoon", "e": "I'm just looking", "u": "صرف دیکھ رہا ہوں", "v": "m"}
+      ]
+    },
+    {
+      "id": "u5l5",
+      "title": "Plans & problems",
+      "items": [
+        {"id": "u5-52", "r": "main kal Lahore jaoonga", "e": "I'll go to Lahore tomorrow", "u": "میں کل لاہور جاؤں گا", "v": "m", "alt": ["main kal lahore jaunga"]},
+        {"id": "u5-53", "r": "hum shaam ko milenge", "e": "we'll meet in the evening", "u": "ہم شام کو ملیں گے"},
+        {"id": "u5-54", "r": "aap kab aayenge?", "e": "when will you come?", "u": "آپ کب آئیں گے؟", "alt": ["aap kab aaenge"]},
+        {"id": "u5-55", "r": "main das minute mein pohnch jaoonga", "e": "I'll be there in ten minutes", "u": "میں دس منٹ میں پہنچ جاؤں گا", "v": "m", "alt": ["main das minute mein pahunch jaunga"]},
+        {"id": "u5-56", "r": "kya aap mujhe le ja sakte hain?", "e": "can you take me?", "u": "کیا آپ مجھے لے جا سکتے ہیں؟"},
+        {"id": "u5-57", "r": "main nahi aa sakta", "e": "I can't come", "u": "میں نہیں آ سکتا", "v": "m"},
+        {"id": "u5-58", "r": "kya main yahan photo le sakta hoon?", "e": "can I take a photo here?", "u": "کیا میں یہاں فوٹو لے سکتا ہوں؟", "v": "m"},
+        {"id": "u5-59", "r": "mujhe raasta nahi pata", "e": "I don't know the way", "u": "مجھے راستہ نہیں پتا", "alt": ["mujhe rasta nahi pata"]},
+        {"id": "u5-60", "r": "mujhe ATM dhoondna hai", "e": "I need to find an ATM", "u": "مجھے اے ٹی ایم ڈھونڈنا ہے"},
+        {"id": "u5-61", "r": "main kho gaya hoon", "e": "I'm lost", "u": "میں کھو گیا ہوں", "v": "m"}
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u5d1",
+      "title": "Asking the way",
+      "setting": "You stop a passer-by to ask for directions.",
+      "me": "B",
+      "people": {"A": {"name": "Passer-by", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u5d1-1", "s": "B", "r": "Maaf kijiye, Dolmen Mall kahan hai?", "e": "Excuse me, where is Dolmen Mall?", "u": "معاف کیجیے، ڈولمن مال کہاں ہے؟"},
+        {"id": "u5d1-2", "s": "A", "r": "Seedha jaiye, phir signal ke baad daayen mudiye.", "e": "Go straight, then turn right after the lights.", "u": "سیدھا جائیے، پھر سگنل کے بعد دائیں مڑیے۔"},
+        {"id": "u5d1-3", "s": "B", "r": "Kitni door hai?", "e": "How far is it?", "u": "کتنی دور ہے؟"},
+        {"id": "u5d1-4", "s": "A", "r": "Zyada door nahi. Paanch minute paidal.", "e": "Not very far. Five minutes on foot.", "u": "زیادہ دور نہیں۔ پانچ منٹ پیدل۔"},
+        {"id": "u5d1-5", "s": "B", "r": "Bohat shukriya!", "e": "Thank you very much!", "u": "بہت شکریہ!"},
+        {"id": "u5d1-6", "s": "A", "r": "Koi baat nahi.", "e": "You're welcome.", "u": "کوئی بات نہیں۔"}
+      ],
+      "questions": [
+        {"q": "Where does he want to go?", "o": ["Dolmen Mall", "The airport", "His hotel"], "a": 0},
+        {"q": "What is the route?", "o": ["Straight, then right after the lights", "Left, then straight on", "Back, then right"], "a": 0},
+        {"q": "How far is it?", "o": ["Five minutes on foot", "Fifteen minutes by car", "An hour"], "a": 0}
+      ]
+    },
+    {
+      "id": "u5d2",
+      "title": "Bargaining for a shawl",
+      "setting": "You're buying a shawl at a market stall.",
+      "me": "B",
+      "people": {"A": {"name": "Shopkeeper", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u5d2-1", "s": "B", "r": "Yeh shawl kitne ki hai?", "e": "How much is this shawl?", "u": "یہ شال کتنے کی ہے؟"},
+        {"id": "u5d2-2", "s": "A", "r": "Teen hazaar rupay.", "e": "Three thousand rupees.", "u": "تین ہزار روپے۔"},
+        {"id": "u5d2-3", "s": "B", "r": "Bohat mehngi hai! Thora kam karein.", "e": "That's very expensive! Please come down a little.", "u": "بہت مہنگی ہے! تھوڑا کم کریں۔"},
+        {"id": "u5d2-4", "s": "A", "r": "Accha, aap ke liye dhaai hazaar.", "e": "OK, for you, two and a half thousand.", "u": "اچھا، آپ کے لیے ڈھائی ہزار۔"},
+        {"id": "u5d2-5", "s": "B", "r": "Do hazaar? Aakhri qeemat?", "e": "Two thousand? Final price?", "u": "دو ہزار؟ آخری قیمت؟"},
+        {"id": "u5d2-6", "s": "A", "r": "Chaliye, do hazaar do sau. Bas.", "e": "Alright, two thousand two hundred. That's it.", "u": "چلیے، دو ہزار دو سو۔ بس۔"},
+        {"id": "u5d2-7", "s": "B", "r": "Theek hai, main yeh le loonga. Card chalega?", "e": "OK, I'll take it. Do you take card?", "u": "ٹھیک ہے، میں یہ لے لوں گا۔ کارڈ چلے گا؟"},
+        {"id": "u5d2-8", "s": "A", "r": "Ji nahi, sirf cash.", "e": "No, cash only.", "u": "جی نہیں، صرف کیش۔"}
+      ],
+      "questions": [
+        {"q": "What was the first price?", "o": ["Rs 2,000", "Rs 3,000", "Rs 5,000"], "a": 1},
+        {"q": "What was the final price?", "o": ["Rs 2,200", "Rs 2,500", "Rs 2,000"], "a": 0},
+        {"q": "How can he pay?", "o": ["Cash only", "Card only", "Either"], "a": 0}
+      ]
+    }
+  ],
+  "situations": [
+    {"p": "You want the driver to stop here.", "a": "u5-05", "d": ["u5-02", "u5-10"]},
+    {"p": "The price seems too high.", "a": "u5-44", "d": ["u5-49", "u5-47"]},
+    {"p": "You're lost in a new neighbourhood.", "a": "u5-61", "d": ["u5-06", "u5-43"]},
+    {"p": "Ask the shopkeeper whether they accept card.", "a": "u5-47", "d": ["u5-48", "u5-08"]},
+    {"p": "A shopkeeper approaches, but you're only browsing.", "a": "u5-51", "d": ["u5-22", "u5-42"]},
+    {"p": "Tell a colleague you'll be there in ten minutes.", "a": "u5-55", "d": ["u5-57", "u5-19"]},
+    {"p": "Your driver is going too fast.", "a": "u5-18", "d": ["u5-21", "u5-14"]}
+  ],
+  "guidebook": [
+    {"h": "Future tense: -ga, -gi, -ge", "t": "Verb stem + ending (masculine shown): **main jaoonga** (I'll go), **tum jaoge**, **woh jayega**, **hum / aap / woh jayenge**. Feminine swaps the final **-a/-e** for **-i**: **main jaoongi**, **woh jayegi**. Like Spanish, the ending carries the person.", "ex": ["u5-52", "u5-53", "u5-54"]},
+    {"h": "sakna: can", "t": "Verb stem + **sakna**: **main aa sakta hoon** (I can come), **main nahi aa sakta** (I can't come), **kya main photo le sakta hoon?** (may I take a photo?).", "ex": ["u5-57", "u5-58"]},
+    {"h": "kitne ka or kitne ki?", "t": "'How much' agrees with the item's gender: **kurta** (m) → **kitne ka hai?**; **shawl** (f) → **kitne ki hai?** Not sure? **Kitne ka** is the safe default.", "ex": ["u5-40", "u5-41"]},
+    {"h": "Numbers are irregular", "t": "Every number from 1 to 100 is its own word, so learn the tens and the ones you'll hear for prices. Big numbers use the South Asian system: **lakh** = 100,000 (written 1,00,000) and **crore** = 10 million. Prices often come as **hazaar** and **lakh**.", "ex": ["u5-36", "u5-37", "u5-38"]},
+    {"h": "Places and times", "t": "Going to a place needs no postposition: **main Lahore jaoonga**. Times of day and days take **ko**: **shaam ko** (in the evening), **peer ko** (on Monday).", "ex": ["u5-52", "u5-53"]},
+    {"h": "Directions", "t": "**daayen** (right), **baayen** (left), **seedha** (straight), **aage** (ahead), **peeche** (back), **saamne** (opposite). With the verb **mudiye** (please turn). Karachi directions often use landmarks: 'signal ke baad', 'masjid ke saamne'.", "ex": ["u5-03", "u5-09"]}
+  ]
+}

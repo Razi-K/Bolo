@@ -1,0 +1,162 @@
+{
+  "id": "u3",
+  "n": 3,
+  "title": "Instructions & the workplace",
+  "goal": "Follow instructions, tell the time, handle meetings formally",
+  "color": "#5B5FE0",
+  "lessons": [
+    {
+      "id": "u3l1",
+      "title": "Numbers 1–12",
+      "items": [
+        {"id": "u3-01", "r": "ek", "e": "one (1)", "u": "ایک"},
+        {"id": "u3-02", "r": "do", "e": "two (2)", "u": "دو"},
+        {"id": "u3-03", "r": "teen", "e": "three (3)", "u": "تین"},
+        {"id": "u3-04", "r": "chaar", "e": "four (4)", "u": "چار", "alt": ["char"]},
+        {"id": "u3-05", "r": "paanch", "e": "five (5)", "u": "پانچ", "alt": ["panch"]},
+        {"id": "u3-06", "r": "chhe", "e": "six (6)", "u": "چھ", "alt": ["che", "chay"]},
+        {"id": "u3-07", "r": "saat", "e": "seven (7)", "u": "سات"},
+        {"id": "u3-08", "r": "aath", "e": "eight (8)", "u": "آٹھ"},
+        {"id": "u3-09", "r": "nau", "e": "nine (9)", "u": "نو"},
+        {"id": "u3-10", "r": "das", "e": "ten (10)", "u": "دس"},
+        {"id": "u3-11", "r": "gyarah", "e": "eleven (11)", "u": "گیارہ", "alt": ["giyarah", "gyara"]},
+        {"id": "u3-12", "r": "barah", "e": "twelve (12)", "u": "بارہ", "alt": ["bara"]}
+      ]
+    },
+    {
+      "id": "u3l2",
+      "title": "Telling the time",
+      "items": [
+        {"id": "u3-13", "r": "kitne baje hain?", "e": "what time is it?", "u": "کتنے بجے ہیں؟"},
+        {"id": "u3-14", "r": "ek baja hai", "e": "it's one o'clock", "u": "ایک بجا ہے"},
+        {"id": "u3-15", "r": "teen baje hain", "e": "it's three o'clock", "u": "تین بجے ہیں"},
+        {"id": "u3-16", "r": "saade nau baje", "e": "at half past nine", "u": "ساڑھے نو بجے", "alt": ["sarhe nau baje", "saray nau baje"]},
+        {"id": "u3-17", "r": "sawa das baje", "e": "at quarter past ten", "u": "سوا دس بجے"},
+        {"id": "u3-18", "r": "paune gyarah baje", "e": "at quarter to eleven", "u": "پونے گیارہ بجے"},
+        {"id": "u3-19", "r": "subah", "e": "morning", "u": "صبح", "alt": ["subha"]},
+        {"id": "u3-20", "r": "dopahar", "e": "afternoon (midday)", "u": "دوپہر", "alt": ["dopehar"]},
+        {"id": "u3-21", "r": "shaam", "e": "evening", "u": "شام", "alt": ["sham"]},
+        {"id": "u3-22", "r": "raat", "e": "night", "u": "رات"},
+        {"id": "u3-23", "r": "aaj", "e": "today", "u": "آج"},
+        {"id": "u3-24", "r": "kal", "e": "tomorrow / yesterday", "u": "کل", "note": "The tense tells you which one."}
+      ]
+    },
+    {
+      "id": "u3l3",
+      "title": "Polite instructions",
+      "items": [
+        {"id": "u3-25", "r": "thora intezaar karein", "e": "please wait a little", "u": "تھوڑا انتظار کریں", "alt": ["thoda intezar karein", "thora intezar karen"]},
+        {"id": "u3-26", "r": "yahan baithiye", "e": "please sit here", "u": "یہاں بیٹھیے", "alt": ["yahan bethiye"]},
+        {"id": "u3-27", "r": "idhar aaiye", "e": "please come this way", "u": "ادھر آئیے", "alt": ["idhar aiye"]},
+        {"id": "u3-28", "r": "mere saath aaiye", "e": "please come with me", "u": "میرے ساتھ آئیے"},
+        {"id": "u3-29", "r": "andar aa jaiye", "e": "please come in", "u": "اندر آ جائیے", "alt": ["andar aa jaaiye"]},
+        {"id": "u3-30", "r": "yeh form bhar dijiye", "e": "please fill in this form", "u": "یہ فارم بھر دیجیے"},
+        {"id": "u3-31", "r": "yahan sign kijiye", "e": "please sign here", "u": "یہاں سائن کیجیے"},
+        {"id": "u3-32", "r": "mujhe email kar dijiye", "e": "please email me", "u": "مجھے ای میل کر دیجیے"},
+        {"id": "u3-33", "r": "ruk jaiye", "e": "please stop / wait", "u": "رک جائیے"},
+        {"id": "u3-34", "r": "fikr na karein", "e": "don't worry", "u": "فکر نہ کریں", "alt": ["fikar na karein"]},
+        {"id": "u3-35", "r": "jaldi kijiye", "e": "please hurry", "u": "جلدی کیجیے"},
+        {"id": "u3-36", "r": "darwaza band kar dein", "e": "please close the door", "u": "دروازہ بند کر دیں"}
+      ]
+    },
+    {
+      "id": "u3l4",
+      "title": "Meetings with seniors",
+      "items": [
+        {"id": "u3-37", "r": "meeting kitne baje hai?", "e": "what time is the meeting?", "u": "میٹنگ کتنے بجے ہے؟"},
+        {"id": "u3-38", "r": "meeting teen baje hai", "e": "the meeting is at three", "u": "میٹنگ تین بجے ہے"},
+        {"id": "u3-39", "r": "meeting cancel ho gayi", "e": "the meeting has been cancelled", "u": "میٹنگ کینسل ہو گئی"},
+        {"id": "u3-40", "r": "woh thori der mein aa jayenge", "e": "he'll be here shortly (respectful)", "u": "وہ تھوڑی دیر میں آ جائیں گے"},
+        {"id": "u3-41", "r": "maaf kijiye, mujhe der ho gayi", "e": "sorry, I'm late", "u": "معاف کیجیے، مجھے دیر ہو گئی"},
+        {"id": "u3-42", "r": "kya main kuch keh sakta hoon?", "e": "may I say something?", "u": "کیا میں کچھ کہہ سکتا ہوں؟", "v": "m"},
+        {"id": "u3-43", "r": "main aap se ittefaq karta hoon", "e": "I agree with you", "u": "میں آپ سے اتفاق کرتا ہوں", "v": "m", "alt": ["main aap se itefaq karta hoon"]},
+        {"id": "u3-44", "r": "maaf kijiye, lekin meri raaye thori mukhtalif hai", "e": "sorry, but my view is a little different", "u": "معاف کیجیے، لیکن میری رائے تھوڑی مختلف ہے", "alt": ["maaf kijiye lekin meri rai thori mukhtalif hai"], "note": "A polite way to disagree with a senior."},
+        {"id": "u3-45", "r": "mujhe thora sochne dijiye", "e": "let me think about it", "u": "مجھے تھوڑا سوچنے دیجیے"},
+        {"id": "u3-46", "r": "main aap ko kal tak bata doonga", "e": "I'll let you know by tomorrow", "u": "میں آپ کو کل تک بتا دوں گا", "v": "m", "alt": ["main aapko kal tak bata dunga"]},
+        {"id": "u3-47", "r": "main is par kaam kar raha hoon", "e": "I'm working on it", "u": "میں اس پر کام کر رہا ہوں", "v": "m"},
+        {"id": "u3-48", "r": "aap ka waqt dene ka shukriya", "e": "thank you for your time", "u": "آپ کا وقت دینے کا شکریہ"}
+      ]
+    },
+    {
+      "id": "u3l5",
+      "title": "Days & schedules",
+      "items": [
+        {"id": "u3-49", "r": "peer", "e": "Monday", "u": "پیر", "alt": ["pir"]},
+        {"id": "u3-50", "r": "mangal", "e": "Tuesday", "u": "منگل"},
+        {"id": "u3-51", "r": "budh", "e": "Wednesday", "u": "بدھ"},
+        {"id": "u3-52", "r": "jumeraat", "e": "Thursday", "u": "جمعرات", "alt": ["jumerat"]},
+        {"id": "u3-53", "r": "jumma", "e": "Friday", "u": "جمعہ", "alt": ["juma", "jumah"]},
+        {"id": "u3-54", "r": "hafta", "e": "Saturday / week", "u": "ہفتہ"},
+        {"id": "u3-55", "r": "itwaar", "e": "Sunday", "u": "اتوار", "alt": ["itwar"]},
+        {"id": "u3-56", "r": "agle hafte", "e": "next week", "u": "اگلے ہفتے"},
+        {"id": "u3-57", "r": "pichle hafte", "e": "last week", "u": "پچھلے ہفتے"},
+        {"id": "u3-58", "r": "jumme ki namaaz ke baad", "e": "after Friday prayers", "u": "جمعے کی نماز کے بعد", "alt": ["jumme ki namaz ke baad"]},
+        {"id": "u3-59", "r": "kal chutti hai", "e": "tomorrow is a holiday", "u": "کل چھٹی ہے"},
+        {"id": "u3-60", "r": "office kitne baje band hota hai?", "e": "what time does the office close?", "u": "آفس کتنے بجے بند ہوتا ہے؟"}
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u3d1",
+      "title": "At reception",
+      "setting": "You arrive for a meeting at a client's office.",
+      "me": "B",
+      "people": {"A": {"name": "Receptionist", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u3d1-1", "s": "A", "r": "Assalaam-o-alaikum. Ji, farmaiye?", "e": "Hello. Yes, how can I help?", "u": "السلام علیکم۔ جی، فرمائیے؟"},
+        {"id": "u3d1-2", "s": "B", "r": "Walaikum assalaam. Meri Khan sahib ke saath meeting hai.", "e": "Hello. I have a meeting with Mr Khan.", "u": "وعلیکم السلام۔ میری خان صاحب کے ساتھ میٹنگ ہے۔"},
+        {"id": "u3d1-3", "s": "A", "r": "Ji, meeting kitne baje hai?", "e": "Yes, what time is the meeting?", "u": "جی، میٹنگ کتنے بجے ہے؟"},
+        {"id": "u3d1-4", "s": "B", "r": "Gyarah baje.", "e": "At eleven.", "u": "گیارہ بجے۔"},
+        {"id": "u3d1-5", "s": "A", "r": "Khan sahib abhi ek call par hain. Thora intezaar karein. Yahan tashreef rakhiye.", "e": "Mr Khan is on a call right now. Please wait a little. Have a seat here.", "u": "خان صاحب ابھی ایک کال پر ہیں۔ تھوڑا انتظار کریں۔ یہاں تشریف رکھیے۔"},
+        {"id": "u3d1-6", "s": "B", "r": "Ji, koi baat nahi.", "e": "Sure, no problem.", "u": "جی، کوئی بات نہیں۔"},
+        {"id": "u3d1-7", "s": "A", "r": "Chai ya paani?", "e": "Tea or water?", "u": "چائے یا پانی؟"},
+        {"id": "u3d1-8", "s": "B", "r": "Sirf paani, shukriya.", "e": "Just water, thanks.", "u": "صرف پانی، شکریہ۔"}
+      ],
+      "questions": [
+        {"q": "Who is the meeting with?", "o": ["Mr Khan", "Mrs Siddiqui", "Sana"], "a": 0},
+        {"q": "What time is the meeting?", "o": ["10:00", "11:00", "12:00"], "a": 1},
+        {"q": "Why must he wait?", "o": ["Mr Khan is on a call", "He is early", "The office is closed"], "a": 0},
+        {"q": "What does he want to drink?", "o": ["Tea", "Water", "Coffee"], "a": 1}
+      ]
+    },
+    {
+      "id": "u3d2",
+      "title": "Rescheduling",
+      "setting": "Mrs Siddiqui tells you about a change of plan.",
+      "me": "B",
+      "people": {"A": {"name": "Mrs Siddiqui", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u3d2-1", "s": "A", "r": "Ali, kal ki meeting cancel ho gayi hai.", "e": "Ali, tomorrow's meeting has been cancelled.", "u": "علی، کل کی میٹنگ کینسل ہو گئی ہے۔"},
+        {"id": "u3d2-2", "s": "B", "r": "Ji, koi baat nahi. Nayi meeting kab hogi?", "e": "OK, no problem. When will the new meeting be?", "u": "جی، کوئی بات نہیں۔ نئی میٹنگ کب ہو گی؟"},
+        {"id": "u3d2-3", "s": "A", "r": "Shayad jumeraat ko, dopahar do baje.", "e": "Maybe Thursday, at two in the afternoon.", "u": "شاید جمعرات کو، دوپہر دو بجے۔"},
+        {"id": "u3d2-4", "s": "B", "r": "Theek hai. Kya main report pehle bhej doon?", "e": "OK. Shall I send the report beforehand?", "u": "ٹھیک ہے۔ کیا میں رپورٹ پہلے بھیج دوں؟"},
+        {"id": "u3d2-5", "s": "A", "r": "Ji, budh tak bhej dijiye.", "e": "Yes, please send it by Wednesday.", "u": "جی، بدھ تک بھیج دیجیے۔"},
+        {"id": "u3d2-6", "s": "B", "r": "Ji, zaroor. Main aap ko email kar doonga.", "e": "Certainly. I'll email it to you.", "u": "جی، ضرور۔ میں آپ کو ای میل کر دوں گا۔"}
+      ],
+      "questions": [
+        {"q": "What happened to tomorrow's meeting?", "o": ["It was cancelled", "It was moved earlier", "It started"], "a": 0},
+        {"q": "When might the new meeting be?", "o": ["Monday morning", "Thursday at 2pm", "Friday evening"], "a": 1},
+        {"q": "When should the report be sent?", "o": ["By Wednesday", "By Friday", "Today"], "a": 0}
+      ]
+    }
+  ],
+  "situations": [
+    {"p": "You arrive late to a meeting.", "a": "u3-41", "d": ["u3-59", "u3-33"]},
+    {"p": "You want to contribute in a meeting with senior partners.", "a": "u3-42", "d": ["u3-35", "u3-29"]},
+    {"p": "Your boss asks for a decision you need time to consider.", "a": "u3-45", "d": ["u3-34", "u3-39"]},
+    {"p": "Someone knocks on your office door.", "a": "u3-29", "d": ["u3-31", "u3-49"]},
+    {"p": "A junior colleague is anxious about a deadline.", "a": "u3-34", "d": ["u3-35", "u3-14"]},
+    {"p": "Thank a senior client at the end of a meeting.", "a": "u3-48", "d": ["u3-25", "u3-38"]},
+    {"p": "You disagree with a senior, politely.", "a": "u3-44", "d": ["u3-43", "u3-47"]}
+  ],
+  "guidebook": [
+    {"h": "Polite commands: -iye and -ein", "t": "For aap, add **-iye** or **-ein** to the verb stem: **baithiye / baithein** (please sit), **aaiye** (please come), **karein** (please do). **-iye** sounds slightly more courteous. Irregular: karna → **kijiye**, dena → **dijiye**, lena → **lijiye**, peena → **pijiye**. Negative: **na karein** (please don't).", "ex": ["u3-26", "u3-31", "u3-34"]},
+    {"h": "Softening with dena and jaana", "t": "Adding **dena** or **jaana** to a verb adds completeness or courtesy: **bhar dijiye** (do fill it in), **aa jaiye** (do come in), **kar dijiye** (please do it for me). Similar to English 'go ahead and…'.", "ex": ["u3-30", "u3-29", "u3-32"]},
+    {"h": "Telling the time with baje", "t": "**Kitne baje hain?** What time is it? Answer: number + **baje** (**ek baja**). **saade** = half past (from 3:30), **sawa** = quarter past, **paune** = quarter to. Special words: **dedh** (1:30), **dhaai** (2:30).", "ex": ["u3-13", "u3-16", "u3-17"]},
+    {"h": "Postpositions come after", "t": "Urdu puts its 'prepositions' after the noun: **office mein** (in the office), **table par** (on the table), **London se** (from London), **aap ko** (to you), **kal tak** (until tomorrow), **mere saath** (with me), **namaaz ke baad** (after prayers).", "ex": ["u3-28", "u3-58"]},
+    {"h": "Kal means both", "t": "**Kal** is both 'yesterday' and 'tomorrow'; **parson** is both 'the day before yesterday' and 'the day after tomorrow'. The tense of the verb tells you which.", "ex": ["u3-24", "u3-59"]},
+    {"h": "Ultra-polite office words", "t": "**Farmaiye** (please, go ahead / how can I help?) and **tashreef rakhiye** (please be seated) are formal and very common with clients and seniors. Use the respectful plural for seniors: **woh aa jayenge**.", "ex": ["u3-40"]},
+    {"h": "Future preview: -ga, -gi, -ge", "t": "**Main bata doonga** (I'll tell), **meeting hogi** (the meeting will be). The ending agrees with gender and number. Full table in Unit 5.", "ex": ["u3-46"]}
+  ]
+}

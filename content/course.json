@@ -1,0 +1,18 @@
+{
+  "title": "Bolo Urdu",
+  "version": 1,
+  "units": ["unit1.json", "unit2.json", "unit3.json", "unit4.json", "unit5.json", "unit6.json"],
+  "phrasebook": "phrasebook.json",
+  "upcoming": [
+    {"n": 7, "title": "Daily routines & habits", "goal": "Your day, habitual present and past, frequency words, reflexive apna"},
+    {"n": 8, "title": "Telling stories", "goal": "The full ne construction, sequencing (pehle, phir, aakhir mein), compound verbs"},
+    {"n": 9, "title": "On the phone & messaging", "goal": "Calls, voice notes, arranging and changing plans, reported speech basics"},
+    {"n": 10, "title": "Health & wellbeing", "goal": "Symptoms, the doctor, advice with chahiye and subjunctive suggestions"},
+    {"n": 11, "title": "Opinions & debate", "goal": "Agreeing, disagreeing, conditionals (agar… to…), news and cricket in more depth"},
+    {"n": 12, "title": "Weddings, Eid & celebrations", "goal": "Customs, invitations, blessings, formal congratulations"},
+    {"n": 13, "title": "Work in depth", "goal": "Negotiation, deadlines, polite refusals, the passive (kiya gaya)"},
+    {"n": 14, "title": "Hopes & plans", "goal": "Subjunctive (-oon, -e), wishes, intentions, future continuous"},
+    {"n": 15, "title": "Karachi life", "goal": "Neighbourhoods, food streets, weather, travel to Lahore and Islamabad"},
+    {"n": 16, "title": "Natural conversation", "goal": "Fillers, idioms, softeners, speed listening and extended role-plays (B1)"}
+  ]
+}

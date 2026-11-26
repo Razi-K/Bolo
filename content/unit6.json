@@ -1,0 +1,165 @@
+{
+  "id": "u6",
+  "n": 6,
+  "title": "Family, likes & opinions",
+  "goal": "Talk with relatives and friends, the past tense, feelings and opinions",
+  "color": "#C2409A",
+  "lessons": [
+    {
+      "id": "u6l1",
+      "title": "Family members",
+      "items": [
+        {"id": "u6-01", "r": "ammi", "e": "mum", "u": "امی"},
+        {"id": "u6-02", "r": "abbu", "e": "dad", "u": "ابو", "alt": ["abu"]},
+        {"id": "u6-03", "r": "bhai", "e": "brother", "u": "بھائی"},
+        {"id": "u6-04", "r": "behen", "e": "sister", "u": "بہن", "alt": ["bahen", "behan"]},
+        {"id": "u6-05", "r": "khala", "e": "aunt (mother's sister)", "u": "خالہ"},
+        {"id": "u6-06", "r": "mamu", "e": "uncle (mother's brother)", "u": "ماموں", "alt": ["mamoo", "maamu"]},
+        {"id": "u6-07", "r": "phuppo", "e": "aunt (father's sister)", "u": "پھپھو", "alt": ["phuppi", "phupho"]},
+        {"id": "u6-08", "r": "chacha", "e": "uncle (father's younger brother)", "u": "چچا"},
+        {"id": "u6-09", "r": "taya", "e": "uncle (father's elder brother)", "u": "تایا"},
+        {"id": "u6-10", "r": "nana", "e": "grandfather (mother's father)", "u": "نانا"},
+        {"id": "u6-11", "r": "nani", "e": "grandmother (mother's mother)", "u": "نانی"},
+        {"id": "u6-12", "r": "dada", "e": "grandfather (father's father)", "u": "دادا"},
+        {"id": "u6-13", "r": "dadi", "e": "grandmother (father's mother)", "u": "دادی"}
+      ]
+    },
+    {
+      "id": "u6l2",
+      "title": "Family chat",
+      "items": [
+        {"id": "u6-14", "r": "aap ke kitne behen bhai hain?", "e": "how many brothers and sisters do you have?", "u": "آپ کے کتنے بہن بھائی ہیں؟"},
+        {"id": "u6-15", "r": "mere do bhai aur ek behen hai", "e": "I have two brothers and one sister", "u": "میرے دو بھائی اور ایک بہن ہے"},
+        {"id": "u6-16", "r": "ghar mein sab kaise hain?", "e": "how is everyone at home?", "u": "گھر میں سب کیسے ہیں؟"},
+        {"id": "u6-17", "r": "sab theek hain, alhamdulillah", "e": "everyone's fine, thank God", "u": "سب ٹھیک ہیں، الحمدللہ"},
+        {"id": "u6-18", "r": "ammi aap ko salaam keh rahi thin", "e": "mum sends you her regards", "u": "امی آپ کو سلام کہہ رہی تھیں", "alt": ["ammi aapko salam keh rahi thin"]},
+        {"id": "u6-19", "r": "bacche kitne bare ho gaye!", "e": "the children have grown so much!", "u": "بچے کتنے بڑے ہو گئے!", "alt": ["bache kitne bade ho gaye"]},
+        {"id": "u6-20", "r": "aap bilkul apne abbu jaise lagte hain", "e": "you look just like your dad", "u": "آپ بالکل اپنے ابو جیسے لگتے ہیں"},
+        {"id": "u6-21", "r": "shaadi kab hai?", "e": "when is the wedding?", "u": "شادی کب ہے؟", "alt": ["shadi kab hai"]},
+        {"id": "u6-22", "r": "aap se mil kar bohat accha laga", "e": "it was really nice to see you", "u": "آپ سے مل کر بہت اچھا لگا"},
+        {"id": "u6-23", "r": "mubarak ho!", "e": "congratulations!", "u": "مبارک ہو!"},
+        {"id": "u6-24", "r": "masha'Allah", "e": "wonderful (lit. as God has willed; said in admiration)", "u": "ماشاءاللہ", "alt": ["mashallah", "mashaallah", "masha allah"], "note": "Say it when praising children, a new home or good news."},
+        {"id": "u6-25", "r": "main aap ko bohat yaad karta tha", "e": "I used to miss you a lot", "u": "میں آپ کو بہت یاد کرتا تھا", "v": "m"}
+      ]
+    },
+    {
+      "id": "u6l3",
+      "title": "The past",
+      "items": [
+        {"id": "u6-26", "r": "main kal aaya", "e": "I came yesterday", "u": "میں کل آیا", "v": "m"},
+        {"id": "u6-27", "r": "main thak gaya hoon", "e": "I'm tired", "u": "میں تھک گیا ہوں", "v": "m"},
+        {"id": "u6-28", "r": "maine khana kha liya", "e": "I've eaten", "u": "میں نے کھانا کھا لیا"},
+        {"id": "u6-29", "r": "maine aap ka message dekha", "e": "I saw your message", "u": "میں نے آپ کا میسج دیکھا"},
+        {"id": "u6-30", "r": "safar lamba tha", "e": "the journey was long", "u": "سفر لمبا تھا"},
+        {"id": "u6-31", "r": "mausam bohat accha tha", "e": "the weather was very nice", "u": "موسم بہت اچھا تھا"},
+        {"id": "u6-32", "r": "woh ghar par nahi thi", "e": "she wasn't at home", "u": "وہ گھر پر نہیں تھی"},
+        {"id": "u6-33", "r": "hum kal mile the", "e": "we met yesterday", "u": "ہم کل ملے تھے"},
+        {"id": "u6-34", "r": "aap kab aaye?", "e": "when did you arrive?", "u": "آپ کب آئے؟"},
+        {"id": "u6-35", "r": "aap ne kya kiya?", "e": "what did you do?", "u": "آپ نے کیا کیا؟"},
+        {"id": "u6-36", "r": "maine bohat enjoy kiya", "e": "I really enjoyed it", "u": "میں نے بہت انجوائے کیا"},
+        {"id": "u6-37", "r": "main pehle bhi Karachi aaya tha", "e": "I've been to Karachi before", "u": "میں پہلے بھی کراچی آیا تھا", "v": "m"}
+      ]
+    },
+    {
+      "id": "u6l4",
+      "title": "Likes, needs & opinions",
+      "items": [
+        {"id": "u6-38", "r": "mujhe yeh pasand hai", "e": "I like this", "u": "مجھے یہ پسند ہے"},
+        {"id": "u6-39", "r": "mujhe yeh pasand nahi", "e": "I don't like this", "u": "مجھے یہ پسند نہیں"},
+        {"id": "u6-40", "r": "mujhe aaram chahiye", "e": "I need some rest", "u": "مجھے آرام چاہیے", "alt": ["mujhe aram chahiye"]},
+        {"id": "u6-41", "r": "mujhe aap ki madad chahiye", "e": "I need your help", "u": "مجھے آپ کی مدد چاہیے"},
+        {"id": "u6-42", "r": "mere khayal mein", "e": "in my opinion", "u": "میرے خیال میں"},
+        {"id": "u6-43", "r": "mere khayal mein yeh behtar hai", "e": "in my opinion this is better", "u": "میرے خیال میں یہ بہتر ہے"},
+        {"id": "u6-44", "r": "main ittefaq nahi karta", "e": "I don't agree", "u": "میں اتفاق نہیں کرتا", "v": "m", "alt": ["main itefaq nahi karta"]},
+        {"id": "u6-45", "r": "mujhe lagta hai", "e": "I feel / I think", "u": "مجھے لگتا ہے"},
+        {"id": "u6-46", "r": "mujhe khushi hai", "e": "I'm glad", "u": "مجھے خوشی ہے"},
+        {"id": "u6-47", "r": "mujhe afsos hai", "e": "I'm sorry (sympathy)", "u": "مجھے افسوس ہے"},
+        {"id": "u6-48", "r": "mujhe neend aa rahi hai", "e": "I'm feeling sleepy", "u": "مجھے نیند آ رہی ہے"},
+        {"id": "u6-49", "r": "mera dil chahta hai", "e": "I'd love to / I feel like it", "u": "میرا دل چاہتا ہے"},
+        {"id": "u6-50", "r": "mujhe sar dard hai", "e": "I have a headache", "u": "مجھے سر درد ہے"}
+      ]
+    },
+    {
+      "id": "u6l5",
+      "title": "Friends: tum",
+      "items": [
+        {"id": "u6-51", "r": "tum kaise ho?", "e": "how are you? (to a friend)", "u": "تم کیسے ہو؟"},
+        {"id": "u6-52", "r": "kya haal hai?", "e": "how's it going?", "u": "کیا حال ہے؟"},
+        {"id": "u6-53", "r": "sab badhiya", "e": "all great", "u": "سب بڑھیا", "alt": ["sab barhiya", "sab badiya"]},
+        {"id": "u6-54", "r": "yaar", "e": "mate / buddy", "u": "یار"},
+        {"id": "u6-55", "r": "idhar aao", "e": "come here (to a friend)", "u": "ادھر آؤ", "alt": ["idhar aao", "idhar ao"]},
+        {"id": "u6-56", "r": "chalo, chalte hain", "e": "come on, let's go (casual)", "u": "چلو، چلتے ہیں"},
+        {"id": "u6-57", "r": "kya kar rahe ho?", "e": "what are you doing? (to a friend)", "u": "کیا کر رہے ہو؟"},
+        {"id": "u6-58", "r": "kuch nahi, bas aise hi", "e": "nothing, just hanging around", "u": "کچھ نہیں، بس ایسے ہی"},
+        {"id": "u6-59", "r": "tumhara naam kya hai?", "e": "what's your name? (to a child or friend)", "u": "تمہارا نام کیا ہے؟"},
+        {"id": "u6-60", "r": "fikr mat karo", "e": "don't worry (casual)", "u": "فکر مت کرو", "alt": ["fikar mat karo"]},
+        {"id": "u6-61", "r": "phir milte hain", "e": "see you later", "u": "پھر ملتے ہیں"},
+        {"id": "u6-62", "r": "apna khayal rakhna", "e": "take care of yourself", "u": "اپنا خیال رکھنا"}
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u6d1",
+      "title": "Visiting your khala",
+      "setting": "You visit your aunt on your first evening in Karachi.",
+      "me": "B",
+      "people": {"A": {"name": "Khala", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u6d1-1", "s": "A", "r": "Arre beta, aa gaye! Kaise ho?", "e": "Oh, my dear, you've arrived! How are you?", "u": "ارے بیٹا، آ گئے! کیسے ہو؟"},
+        {"id": "u6d1-2", "s": "B", "r": "Assalaam-o-alaikum khala. Main theek hoon. Aap kaisi hain?", "e": "Hello, auntie. I'm fine. How are you?", "u": "السلام علیکم خالہ۔ میں ٹھیک ہوں۔ آپ کیسی ہیں؟"},
+        {"id": "u6d1-3", "s": "A", "r": "Main bilkul theek hoon. Safar kaisa tha?", "e": "I'm very well. How was the journey?", "u": "میں بالکل ٹھیک ہوں۔ سفر کیسا تھا؟"},
+        {"id": "u6d1-4", "s": "B", "r": "Thora lamba tha. Main thora thak gaya hoon.", "e": "It was a bit long. I'm a bit tired.", "u": "تھوڑا لمبا تھا۔ میں تھوڑا تھک گیا ہوں۔"},
+        {"id": "u6d1-5", "s": "A", "r": "Accha, pehle khana kha lo, phir aaram karna.", "e": "OK, eat first, then rest.", "u": "اچھا، پہلے کھانا کھا لو، پھر آرام کرنا۔"},
+        {"id": "u6d1-6", "s": "B", "r": "Ji khala. Ammi aap ko salaam keh rahi thin.", "e": "Yes, auntie. Mum sends you her regards.", "u": "جی خالہ۔ امی آپ کو سلام کہہ رہی تھیں۔"},
+        {"id": "u6d1-7", "s": "A", "r": "Walaikum assalaam! Ghar mein sab kaise hain?", "e": "And to her! How is everyone at home?", "u": "وعلیکم السلام! گھر میں سب کیسے ہیں؟"},
+        {"id": "u6d1-8", "s": "B", "r": "Sab theek hain, alhamdulillah.", "e": "Everyone's fine, thank God.", "u": "سب ٹھیک ہیں، الحمدللہ۔"}
+      ],
+      "questions": [
+        {"q": "How was the journey?", "o": ["A bit long", "Very short", "Terrible"], "a": 0},
+        {"q": "What does khala tell him to do first?", "o": ["Eat", "Sleep", "Phone his mum"], "a": 0},
+        {"q": "Who sends regards?", "o": ["His mum", "His dad", "His sister"], "a": 0}
+      ]
+    },
+    {
+      "id": "u6d2",
+      "title": "Catching up with a friend",
+      "setting": "Your old friend Zara calls round. Friends use tum.",
+      "me": "B",
+      "people": {"A": {"name": "Zara", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u6d2-1", "s": "A", "r": "Yaar, kya haal hai? Kab aaye?", "e": "Hey, how's it going? When did you arrive?", "u": "یار، کیا حال ہے؟ کب آئے؟"},
+        {"id": "u6d2-2", "s": "B", "r": "Sab badhiya! Main kal aaya.", "e": "All great! I arrived yesterday.", "u": "سب بڑھیا! میں کل آیا۔"},
+        {"id": "u6d2-3", "s": "A", "r": "Aaj shaam kya kar rahe ho?", "e": "What are you doing this evening?", "u": "آج شام کیا کر رہے ہو؟"},
+        {"id": "u6d2-4", "s": "B", "r": "Kuch nahi, bas aise hi. Kyun?", "e": "Nothing much. Why?", "u": "کچھ نہیں، بس ایسے ہی۔ کیوں؟"},
+        {"id": "u6d2-5", "s": "A", "r": "Chalo, Do Darya chalte hain. Wahan ka khana bohat accha hai.", "e": "Let's go to Do Darya. The food there is great.", "u": "چلو، دو دریا چلتے ہیں۔ وہاں کا کھانا بہت اچھا ہے۔"},
+        {"id": "u6d2-6", "s": "B", "r": "Zabardast! Kitne baje?", "e": "Brilliant! What time?", "u": "زبردست! کتنے بجے؟"},
+        {"id": "u6d2-7", "s": "A", "r": "Saat baje. Main tumhe location bhej doongi.", "e": "Seven. I'll send you the location.", "u": "سات بجے۔ میں تمہیں لوکیشن بھیج دوں گی۔"},
+        {"id": "u6d2-8", "s": "B", "r": "Theek hai, phir milte hain!", "e": "OK, see you later!", "u": "ٹھیک ہے، پھر ملتے ہیں!"}
+      ],
+      "questions": [
+        {"q": "When did he arrive?", "o": ["Yesterday", "Today", "Last week"], "a": 0},
+        {"q": "Where are they going?", "o": ["Do Darya", "Dolmen Mall", "Burns Road"], "a": 0},
+        {"q": "What time?", "o": ["7 o'clock", "8 o'clock", "6 o'clock"], "a": 0}
+      ]
+    }
+  ],
+  "situations": [
+    {"p": "Your cousin tells you about their engagement.", "a": "u6-23", "d": ["u6-47", "u6-53"]},
+    {"p": "You're exhausted after the long flight.", "a": "u6-27", "d": ["u6-28", "u6-38"]},
+    {"p": "Your aunt asks if you're hungry, but you've already eaten.", "a": "u6-28", "d": ["u6-34", "u6-50"]},
+    {"p": "A relative shows you their new baby.", "a": "u6-24", "d": ["u6-54", "u6-50"]},
+    {"p": "Greet a close friend casually.", "a": "u6-52", "d": ["u6-35", "u6-42"]},
+    {"p": "Say goodbye warmly to a friend.", "a": "u6-62", "d": ["u6-55", "u6-40"]},
+    {"p": "Someone tells you sad news about a relative.", "a": "u6-47", "d": ["u6-46", "u6-23"]}
+  ],
+  "guidebook": [
+    {"h": "Precise family words", "t": "Urdu names exactly which side of the family someone is on: **khala/mamu** (mother's sister/brother), **phuppo/chacha/taya** (father's sister/younger brother/elder brother), **nana/nani** vs **dada/dadi**. Add **ji** for respect: **khala ji**. Elders call younger relatives **beta** (child), whatever their gender.", "ex": ["u6-05", "u6-07"]},
+    {"h": "Was: tha, thi, the, thin", "t": "The past of hai agrees in gender and number: **tha** (m sg), **thi** (f sg), **the** (m pl / respect), **thin** (f pl / respect). **Safar lamba tha**, **woh ghar par nahi thi**.", "ex": ["u6-30", "u6-32"]},
+    {"h": "Simple past: -a, -i, -e", "t": "Verbs that don't take an object (come, go, arrive, get tired) agree with the subject: **main aaya** (I came, man), **woh aayi** (she came), **aap kab aaye?** Perfect tense adds **hoon/hai**: **main thak gaya hoon**.", "ex": ["u6-26", "u6-34", "u6-27"]},
+    {"h": "The ne construction", "t": "With verbs that take an object (eat, see, do), the past works like 'by me the food was eaten': the subject takes **ne** (**main → maine**, **aap → aap ne**) and the verb agrees with the object. **Maine khana khaya** (khana m), **maine chai pi** (chai f). Don't worry about perfection: people will understand you either way.", "ex": ["u6-28", "u6-29", "u6-35"]},
+    {"h": "Used to: -ta tha", "t": "Habitual past = present habitual + **tha**: **main yaad karta tha** (I used to miss), **hum wahan rehte the** (we used to live there).", "ex": ["u6-25"]},
+    {"h": "Tum for friends", "t": "**Tum** is for friends, younger relatives and children. Verbs: **tum ho**, **kar rahe ho**. Commands end in **-o**: **aao, karo, chalo**. 'Your' = **tumhara/tumhari**. Elders may use tum with you; keep using **aap** back.", "ex": ["u6-51", "u6-55", "u6-59"]},
+    {"h": "Feelings and opinions", "t": "Many feelings use **mujhe** + noun + **hai**: **mujhe khushi hai** (I'm glad), **mujhe afsos hai** (I'm sorry), **mujhe sar dard hai**. For opinions: **mere khayal mein…** or **mujhe lagta hai…**", "ex": ["u6-46", "u6-42", "u6-45"]}
+  ]
+}

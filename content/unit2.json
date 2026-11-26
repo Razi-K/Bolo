@@ -1,0 +1,164 @@
+{
+  "id": "u2",
+  "n": 2,
+  "title": "Small talk with colleagues",
+  "goal": "Chat about work, family, chai, cricket and the news",
+  "color": "#F2555A",
+  "lessons": [
+    {
+      "id": "u2l1",
+      "title": "Work talk",
+      "items": [
+        {"id": "u2-01", "r": "aap kya kaam karte hain?", "e": "what do you do (for work)?", "u": "آپ کیا کام کرتے ہیں؟"},
+        {"id": "u2-02", "r": "main wakeel hoon", "e": "I'm a lawyer", "u": "میں وکیل ہوں", "alt": ["main vakeel hoon", "main wakil hoon"]},
+        {"id": "u2-03", "r": "main bank mein kaam karta hoon", "e": "I work in a bank", "u": "میں بینک میں کام کرتا ہوں", "v": "m"},
+        {"id": "u2-04", "r": "main finance mein hoon", "e": "I'm in finance", "u": "میں فنانس میں ہوں"},
+        {"id": "u2-05", "r": "aap kitne saal se yahan hain?", "e": "how many years have you been here?", "u": "آپ کتنے سال سے یہاں ہیں؟"},
+        {"id": "u2-06", "r": "aaj kal bohat kaam hai", "e": "there's a lot of work these days", "u": "آج کل بہت کام ہے"},
+        {"id": "u2-07", "r": "aap ka office kahan hai?", "e": "where is your office?", "u": "آپ کا آفس کہاں ہے؟"},
+        {"id": "u2-08", "r": "mera office Chundrigar Road par hai", "e": "my office is on Chundrigar Road", "u": "میرا آفس چندریگر روڈ پر ہے", "note": "I.I. Chundrigar Road is Karachi's financial district."},
+        {"id": "u2-09", "r": "yeh meri team hai", "e": "this is my team", "u": "یہ میری ٹیم ہے"},
+        {"id": "u2-10", "r": "kaam kaisa chal raha hai?", "e": "how's work going?", "u": "کام کیسا چل رہا ہے؟"},
+        {"id": "u2-11", "r": "sab theek chal raha hai", "e": "everything's going fine", "u": "سب ٹھیک چل رہا ہے"},
+        {"id": "u2-12", "r": "thora busy hoon", "e": "I'm a bit busy", "u": "تھوڑا بزی ہوں", "v": "m", "alt": ["thoda busy hoon"]}
+      ]
+    },
+    {
+      "id": "u2l2",
+      "title": "Family & home",
+      "items": [
+        {"id": "u2-13", "r": "aap ki shaadi ho gayi hai?", "e": "are you married?", "u": "آپ کی شادی ہو گئی ہے؟", "alt": ["aap ki shadi ho gayi hai"]},
+        {"id": "u2-14", "r": "ji, meri shaadi ho gayi hai", "e": "yes, I'm married", "u": "جی، میری شادی ہو گئی ہے"},
+        {"id": "u2-15", "r": "ji nahi, abhi nahi", "e": "no, not yet", "u": "جی نہیں، ابھی نہیں"},
+        {"id": "u2-16", "r": "aap ke bacche hain?", "e": "do you have children?", "u": "آپ کے بچے ہیں؟", "alt": ["aap ke bache hain"]},
+        {"id": "u2-17", "r": "mere do bacche hain", "e": "I have two children", "u": "میرے دو بچے ہیں", "alt": ["mere do bache hain"]},
+        {"id": "u2-18", "r": "mere walid Lahore se hain", "e": "my father is from Lahore", "u": "میرے والد لاہور سے ہیں", "note": "Respectful plural: one father, but 'hain'."},
+        {"id": "u2-19", "r": "meri walida Karachi se hain", "e": "my mother is from Karachi", "u": "میری والدہ کراچی سے ہیں"},
+        {"id": "u2-20", "r": "main London mein paida hua", "e": "I was born in London", "u": "میں لندن میں پیدا ہوا", "v": "m"},
+        {"id": "u2-21", "r": "aap ka ghar kahan hai?", "e": "where is your home?", "u": "آپ کا گھر کہاں ہے؟"},
+        {"id": "u2-22", "r": "main Clifton mein reh raha hoon", "e": "I'm staying in Clifton", "u": "میں کلفٹن میں رہ رہا ہوں", "v": "m"},
+        {"id": "u2-23", "r": "Karachi bohat bara shehar hai", "e": "Karachi is a very big city", "u": "کراچی بہت بڑا شہر ہے", "alt": ["karachi bohat bada shehar hai"]},
+        {"id": "u2-24", "r": "mujhe Karachi accha lagta hai", "e": "I like Karachi", "u": "مجھے کراچی اچھا لگتا ہے"}
+      ]
+    },
+    {
+      "id": "u2l3",
+      "title": "Chai break",
+      "items": [
+        {"id": "u2-25", "r": "chai piyenge?", "e": "will you have some tea?", "u": "چائے پئیں گے؟", "alt": ["chai peeyenge"]},
+        {"id": "u2-26", "r": "chai ho jaye?", "e": "shall we have some tea?", "u": "چائے ہو جائے؟", "alt": ["chai ho jaaye"]},
+        {"id": "u2-27", "r": "doodh patti", "e": "milky tea (tea brewed in milk)", "u": "دودھ پتی", "alt": ["dudh patti"]},
+        {"id": "u2-28", "r": "cheeni kam", "e": "less sugar", "u": "چینی کم", "alt": ["chini kam"]},
+        {"id": "u2-29", "r": "cheeni ke baghair", "e": "without sugar", "u": "چینی کے بغیر", "alt": ["chini ke bagair", "cheeni ke bagair"]},
+        {"id": "u2-30", "r": "ek cup aur", "e": "one more cup", "u": "ایک کپ اور"},
+        {"id": "u2-31", "r": "bohat mazay ki chai hai", "e": "the tea is really good", "u": "بہت مزے کی چائے ہے", "alt": ["bohat maze ki chai hai"]},
+        {"id": "u2-32", "r": "mujhe chai bohat pasand hai", "e": "I love tea", "u": "مجھے چائے بہت پسند ہے"},
+        {"id": "u2-33", "r": "aap coffee peete hain?", "e": "do you drink coffee?", "u": "آپ کافی پیتے ہیں؟"},
+        {"id": "u2-34", "r": "lunch kab hai?", "e": "when is lunch?", "u": "لنچ کب ہے؟"},
+        {"id": "u2-35", "r": "aaj mausam accha hai", "e": "the weather is nice today", "u": "آج موسم اچھا ہے"},
+        {"id": "u2-36", "r": "bohat garmi hai", "e": "it's very hot", "u": "بہت گرمی ہے"},
+        {"id": "u2-37", "r": "London mein bohat sardi hai", "e": "it's very cold in London", "u": "لندن میں بہت سردی ہے"}
+      ]
+    },
+    {
+      "id": "u2l4",
+      "title": "Cricket & the news",
+      "items": [
+        {"id": "u2-38", "r": "kal ka match dekha?", "e": "did you see yesterday's match?", "u": "کل کا میچ دیکھا؟"},
+        {"id": "u2-39", "r": "haan, maine dekha", "e": "yes, I saw it", "u": "ہاں، میں نے دیکھا"},
+        {"id": "u2-40", "r": "kaun jeeta?", "e": "who won?", "u": "کون جیتا؟"},
+        {"id": "u2-41", "r": "Pakistan jeet gaya!", "e": "Pakistan won!", "u": "پاکستان جیت گیا!"},
+        {"id": "u2-42", "r": "bohat zabardast match tha", "e": "it was a fantastic match", "u": "بہت زبردست میچ تھا"},
+        {"id": "u2-43", "r": "aap ka favourite player kaun hai?", "e": "who's your favourite player?", "u": "آپ کا فیورٹ پلیئر کون ہے؟"},
+        {"id": "u2-44", "r": "main cricket ka shauqeen hoon", "e": "I'm a cricket fan", "u": "میں کرکٹ کا شوقین ہوں", "v": "m", "alt": ["main cricket ka shaukeen hoon"]},
+        {"id": "u2-45", "r": "sach mein?", "e": "really?", "u": "سچ میں؟"},
+        {"id": "u2-46", "r": "kya baat hai!", "e": "brilliant! (lit. what a thing!)", "u": "کیا بات ہے!"},
+        {"id": "u2-47", "r": "haan, maine bhi suna", "e": "yes, I heard too", "u": "ہاں، میں نے بھی سنا"},
+        {"id": "u2-48", "r": "aaj kal halaat kaise hain?", "e": "how are things these days?", "u": "آج کل حالات کیسے ہیں؟", "note": "Halaat = the general situation (economy, politics, city life)."},
+        {"id": "u2-49", "r": "mehngai bohat barh gayi hai", "e": "prices have gone up a lot", "u": "مہنگائی بہت بڑھ گئی ہے", "alt": ["mehngai bohat badh gayi hai"]},
+        {"id": "u2-50", "r": "yeh to bohat afsos ki baat hai", "e": "that's really unfortunate", "u": "یہ تو بہت افسوس کی بات ہے"},
+        {"id": "u2-51", "r": "mera khayal hai aap theek keh rahe hain", "e": "I think you're right", "u": "میرا خیال ہے آپ ٹھیک کہہ رہے ہیں"}
+      ]
+    },
+    {
+      "id": "u2l5",
+      "title": "Keep it going",
+      "items": [
+        {"id": "u2-52", "r": "phir kya hua?", "e": "then what happened?", "u": "پھر کیا ہوا؟"},
+        {"id": "u2-53", "r": "accha, phir?", "e": "I see, and then?", "u": "اچھا، پھر؟"},
+        {"id": "u2-54", "r": "mujhe is ke baare mein nahi pata", "e": "I don't know about that", "u": "مجھے اس کے بارے میں نہیں پتا", "alt": ["mujhe iske baare mein nahi pata"]},
+        {"id": "u2-55", "r": "aap ka kya khayal hai?", "e": "what do you think?", "u": "آپ کا کیا خیال ہے؟"},
+        {"id": "u2-56", "r": "bilkul theek", "e": "absolutely right", "u": "بالکل ٹھیک"},
+        {"id": "u2-57", "r": "shayad", "e": "maybe", "u": "شاید"},
+        {"id": "u2-58", "r": "mujhe English mein samjhaiye", "e": "please explain it to me in English", "u": "مجھے انگلش میں سمجھائیے"},
+        {"id": "u2-59", "r": "main samajh gaya", "e": "I understood", "u": "میں سمجھ گیا", "v": "m"},
+        {"id": "u2-60", "r": "yeh dilchasp hai", "e": "that's interesting", "u": "یہ دلچسپ ہے"},
+        {"id": "u2-61", "r": "aap ke weekend ke kya plans hain?", "e": "what are your weekend plans?", "u": "آپ کے ویک اینڈ کے کیا پلانز ہیں؟"},
+        {"id": "u2-62", "r": "chaliye, chalte hain", "e": "come on, let's go", "u": "چلیے، چلتے ہیں"}
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u2d1",
+      "title": "Chai break",
+      "setting": "Ayesha from another team chats with you over tea.",
+      "me": "B",
+      "people": {"A": {"name": "Ayesha", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u2d1-1", "s": "A", "r": "Chai piyenge?", "e": "Will you have some tea?", "u": "چائے پئیں گے؟"},
+        {"id": "u2d1-2", "s": "B", "r": "Ji, shukriya. Doodh patti, cheeni kam.", "e": "Yes, thanks. Milky tea, less sugar.", "u": "جی، شکریہ۔ دودھ پتی، چینی کم۔"},
+        {"id": "u2d1-3", "s": "A", "r": "London mein aap kya kaam karte hain?", "e": "What do you do in London?", "u": "لندن میں آپ کیا کام کرتے ہیں؟"},
+        {"id": "u2d1-4", "s": "B", "r": "Main wakeel hoon. Ek bank ke saath kaam karta hoon.", "e": "I'm a lawyer. I work with a bank.", "u": "میں وکیل ہوں۔ ایک بینک کے ساتھ کام کرتا ہوں۔"},
+        {"id": "u2d1-5", "s": "A", "r": "Accha! Aap ki shaadi ho gayi hai?", "e": "I see! Are you married?", "u": "اچھا! آپ کی شادی ہو گئی ہے؟"},
+        {"id": "u2d1-6", "s": "B", "r": "Ji, aur mere do bacche hain.", "e": "Yes, and I have two children.", "u": "جی، اور میرے دو بچے ہیں۔"},
+        {"id": "u2d1-7", "s": "A", "r": "Masha'Allah! Karachi kaisa lag raha hai?", "e": "Lovely! How are you finding Karachi?", "u": "ماشاءاللہ! کراچی کیسا لگ رہا ہے؟"},
+        {"id": "u2d1-8", "s": "B", "r": "Bohat accha. Lekin bohat garmi hai!", "e": "Very nice. But it's very hot!", "u": "بہت اچھا۔ لیکن بہت گرمی ہے!"}
+      ],
+      "questions": [
+        {"q": "How does he take his tea?", "o": ["Milky, less sugar", "Black, no sugar", "With extra sugar"], "a": 0},
+        {"q": "What is his job?", "o": ["Banker", "Lawyer", "Accountant"], "a": 1},
+        {"q": "How many children does he have?", "o": ["One", "Two", "Three"], "a": 1},
+        {"q": "What does he say about Karachi?", "o": ["It's cold", "It's very hot", "It's quiet"], "a": 1}
+      ]
+    },
+    {
+      "id": "u2d2",
+      "title": "Cricket talk",
+      "setting": "Sana wants to talk about last night's match.",
+      "me": "B",
+      "people": {"A": {"name": "Sana", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u2d2-1", "s": "A", "r": "Kal ka match dekha?", "e": "Did you see yesterday's match?", "u": "کل کا میچ دیکھا؟"},
+        {"id": "u2d2-2", "s": "B", "r": "Haan, maine dekha! Bohat zabardast match tha.", "e": "Yes, I saw it! It was a fantastic match.", "u": "ہاں، میں نے دیکھا! بہت زبردست میچ تھا۔"},
+        {"id": "u2d2-3", "s": "A", "r": "Aakhri over mein barah run chahiye the.", "e": "Twelve runs were needed in the last over.", "u": "آخری اوور میں بارہ رن چاہیے تھے۔"},
+        {"id": "u2d2-4", "s": "B", "r": "Aur Pakistan jeet gaya! Kya baat hai!", "e": "And Pakistan won! Brilliant!", "u": "اور پاکستان جیت گیا! کیا بات ہے!"},
+        {"id": "u2d2-5", "s": "A", "r": "Aap ka favourite player kaun hai?", "e": "Who's your favourite player?", "u": "آپ کا فیورٹ پلیئر کون ہے؟"},
+        {"id": "u2d2-6", "s": "B", "r": "Mujhe fast bowlers sab se zyada pasand hain.", "e": "I like the fast bowlers most.", "u": "مجھے فاسٹ باؤلرز سب سے زیادہ پسند ہیں۔"}
+      ],
+      "questions": [
+        {"q": "Who won?", "o": ["Pakistan", "England", "Australia"], "a": 0},
+        {"q": "How many runs were needed in the last over?", "o": ["Six", "Twelve", "Twenty"], "a": 1},
+        {"q": "Which players does he like most?", "o": ["Spinners", "Fast bowlers", "Openers"], "a": 1}
+      ]
+    }
+  ],
+  "situations": [
+    {"p": "You'd like another cup of tea.", "a": "u2-30", "d": ["u2-36", "u2-57"]},
+    {"p": "A colleague tells you some surprising news.", "a": "u2-45", "d": ["u2-57", "u2-62"]},
+    {"p": "You want to ask a colleague's opinion.", "a": "u2-55", "d": ["u2-52", "u2-40"]},
+    {"p": "Someone asks how work is going. All is well.", "a": "u2-11", "d": ["u2-40", "u2-28"]},
+    {"p": "The tea lady asks how you take it. You want less sugar.", "a": "u2-28", "d": ["u2-36", "u2-57"]},
+    {"p": "A colleague pauses in the middle of a story.", "a": "u2-53", "d": ["u2-15", "u2-12"]},
+    {"p": "The conversation has moved to a topic you know nothing about.", "a": "u2-54", "d": ["u2-46", "u2-41"]}
+  ],
+  "guidebook": [
+    {"h": "Masculine and feminine", "t": "Every noun is masculine or feminine. Words ending in **-a** are usually masculine (**kamra**, **bacha**); many ending in **-i** are feminine (**chai**, **gaari**), with exceptions (**paani** and **aadmi** are masculine). Adjectives ending in **-a** change: **accha din**, **acchi chai**, **acche log**.", "ex": ["u2-23", "u2-31"]},
+    {"h": "ka, ki, ke: 's and 'of'", "t": "The possessive comes after the owner and agrees with the thing owned: **Ali ka ghar** (Ali's house), **Ali ki gaari** (Ali's car), **Ali ke bacche** (Ali's children). Think of French *de* that also agrees.", "ex": ["u2-07", "u2-38"]},
+    {"h": "Present habitual: -ta, -ti, -te", "t": "For habits and facts: verb stem + **ta/ti/te** + to be. **Main kaam karta hoon** (I work), **aap kya kaam karte hain?** (what do you do?). As a man, you use **-ta**; aap takes **-te**.", "ex": ["u2-03", "u2-01"]},
+    {"h": "Question words", "t": "**kya** (what), **kahan** (where), **kab** (when), **kaun** (who), **kitna/kitne** (how much/many), **kaise** (how), **kyun** (why). They sit before the verb. **Kya** at the start turns a statement into a yes/no question.", "ex": ["u2-21", "u2-34", "u2-40"]},
+    {"h": "Liking: mujhe ... pasand hai", "t": "Like Spanish *me gusta*, the thing liked is the grammatical subject: **mujhe chai pasand hai** (tea is pleasing to me). **Mujhe accha lagta hai** works the same way.", "ex": ["u2-32", "u2-24"]},
+    {"h": "English inside Urdu", "t": "Educated Karachi speakers mix English nouns freely, especially at work: **meeting mein**, **busy hoon**, **match dekha?** Keep the Urdu frame (verbs, postpositions, word order) and borrow English nouns when you lack the word. It sounds natural, not lazy.", "ex": ["u2-12", "u2-43"]},
+    {"h": "Sneak peek: maine", "t": "In the past tense, with verbs that take an object (see, hear, eat), **main** becomes **maine**: **maine dekha** (I saw), **maine suna** (I heard). Full story in Unit 6.", "ex": ["u2-39", "u2-47"]}
+  ]
+}

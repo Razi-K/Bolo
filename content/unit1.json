@@ -1,0 +1,161 @@
+{
+  "id": "u1",
+  "n": 1,
+  "title": "Greetings & introductions",
+  "goal": "Greet people, introduce yourself, be polite to seniors",
+  "color": "#0FA3A3",
+  "lessons": [
+    {
+      "id": "u1l1",
+      "title": "Salaam!",
+      "items": [
+        {"id": "u1-01", "r": "assalaam-o-alaikum", "e": "hello (lit. peace be upon you)", "u": "السلام علیکم", "alt": ["salaam alaikum", "assalamualaikum", "asalam o alaikum", "salam alaikum", "assalam o alaikum"], "note": "The standard greeting for anyone, any time of day."},
+        {"id": "u1-02", "r": "walaikum assalaam", "e": "hello (reply: and peace be upon you)", "u": "وعلیکم السلام", "alt": ["walaikum salaam", "wa alaikum assalam", "walaikumsalam", "walaikum salam"]},
+        {"id": "u1-03", "r": "ji", "e": "yes (polite) / I'm listening", "u": "جی", "note": "Your most useful word. 'Ji?' with a rising tone means 'Pardon?'"},
+        {"id": "u1-04", "r": "ji nahi", "e": "no (polite)", "u": "جی نہیں"},
+        {"id": "u1-05", "r": "haan", "e": "yes", "u": "ہاں"},
+        {"id": "u1-06", "r": "nahi", "e": "no / not", "u": "نہیں"},
+        {"id": "u1-07", "r": "aap kaise hain?", "e": "how are you? (to a man)", "u": "آپ کیسے ہیں؟", "note": "To a woman: aap kaisi hain?"},
+        {"id": "u1-08", "r": "main theek hoon", "e": "I'm fine", "u": "میں ٹھیک ہوں", "v": "m"},
+        {"id": "u1-09", "r": "alhamdulillah, main theek hoon", "e": "thank God, I'm fine", "u": "الحمدللہ، میں ٹھیک ہوں", "v": "m", "alt": ["alhamdulillah main theek hoon"]},
+        {"id": "u1-10", "r": "aur aap?", "e": "and you?", "u": "اور آپ؟"},
+        {"id": "u1-11", "r": "aap kaisi hain?", "e": "how are you? (to a woman)", "u": "آپ کیسی ہیں؟"},
+        {"id": "u1-12", "r": "khuda hafiz", "e": "goodbye", "u": "خدا حافظ", "alt": ["allah hafiz"], "note": "Allah hafiz is equally common."}
+      ]
+    },
+    {
+      "id": "u1l2",
+      "title": "Courtesy",
+      "items": [
+        {"id": "u1-13", "r": "shukriya", "e": "thank you", "u": "شکریہ"},
+        {"id": "u1-14", "r": "bohat shukriya", "e": "thank you very much", "u": "بہت شکریہ", "alt": ["bahut shukriya"]},
+        {"id": "u1-15", "r": "koi baat nahi", "e": "no problem / don't mention it", "u": "کوئی بات نہیں"},
+        {"id": "u1-16", "r": "maaf kijiye", "e": "excuse me / sorry (polite)", "u": "معاف کیجیے", "alt": ["maaf kijiyega", "maaf kijie"]},
+        {"id": "u1-17", "r": "meherbaani", "e": "kindness (used like 'thanks' or 'please')", "u": "مہربانی", "alt": ["meharbani", "mehrbani"]},
+        {"id": "u1-18", "r": "meherbaani kar ke", "e": "please (lit. doing a kindness)", "u": "مہربانی کر کے", "alt": ["meharbani karke", "meherbani karke"]},
+        {"id": "u1-19", "r": "zaroor", "e": "of course / certainly", "u": "ضرور", "alt": ["zarur"]},
+        {"id": "u1-20", "r": "ji haan", "e": "yes indeed", "u": "جی ہاں"},
+        {"id": "u1-21", "r": "theek hai", "e": "OK / alright", "u": "ٹھیک ہے"},
+        {"id": "u1-22", "r": "accha", "e": "I see / OK / good", "u": "اچھا", "alt": ["acha", "achha"]},
+        {"id": "u1-23", "r": "bohat accha", "e": "very good", "u": "بہت اچھا", "alt": ["bahut acha"]},
+        {"id": "u1-24", "r": "insha'Allah", "e": "God willing (hopefully)", "u": "ان شاء اللہ", "alt": ["inshallah", "inshaallah", "insha allah"], "note": "Used constantly for anything in the future, even tomorrow's meeting."}
+      ]
+    },
+    {
+      "id": "u1l3",
+      "title": "Introductions",
+      "items": [
+        {"id": "u1-25", "r": "mera naam Ali hai", "e": "my name is Ali", "u": "میرا نام علی ہے", "v": "m", "note": "Swap in your own name when speaking."},
+        {"id": "u1-26", "r": "aap ka naam kya hai?", "e": "what is your name?", "u": "آپ کا نام کیا ہے؟", "alt": ["aapka naam kya hai"]},
+        {"id": "u1-27", "r": "aap se mil kar khushi hui", "e": "pleased to meet you", "u": "آپ سے مل کر خوشی ہوئی", "alt": ["aapse mil kar khushi hui", "aap se milkar khushi hui"]},
+        {"id": "u1-28", "r": "mujhe bhi", "e": "me too / likewise", "u": "مجھے بھی"},
+        {"id": "u1-29", "r": "main London se hoon", "e": "I'm from London", "u": "میں لندن سے ہوں"},
+        {"id": "u1-30", "r": "aap kahan se hain?", "e": "where are you from?", "u": "آپ کہاں سے ہیں؟"},
+        {"id": "u1-31", "r": "main British Pakistani hoon", "e": "I'm British Pakistani", "u": "میں برٹش پاکستانی ہوں"},
+        {"id": "u1-32", "r": "mera khandaan Pakistan se hai", "e": "my family is from Pakistan", "u": "میرا خاندان پاکستان سے ہے", "alt": ["mera khandan pakistan se hai"]},
+        {"id": "u1-33", "r": "main yahan kaam ke liye aaya hoon", "e": "I've come here for work", "u": "میں یہاں کام کے لیے آیا ہوں", "v": "m"},
+        {"id": "u1-34", "r": "yeh mera pehla din hai", "e": "this is my first day", "u": "یہ میرا پہلا دن ہے"},
+        {"id": "u1-35", "r": "main thori thori Urdu bolta hoon", "e": "I speak a little Urdu", "u": "میں تھوڑی تھوڑی اردو بولتا ہوں", "v": "m"},
+        {"id": "u1-36", "r": "meri Urdu itni acchi nahi hai", "e": "my Urdu isn't that good", "u": "میری اردو اتنی اچھی نہیں ہے"}
+      ]
+    },
+    {
+      "id": "u1l4",
+      "title": "Respect for seniors",
+      "items": [
+        {"id": "u1-37", "r": "janaab", "e": "sir (respectful)", "u": "جناب", "alt": ["janab"]},
+        {"id": "u1-38", "r": "ji, sir", "e": "yes, sir", "u": "جی، سر", "note": "In Karachi offices, 'sir' and 'ma'am' are standard for seniors."},
+        {"id": "u1-39", "r": "tashreef rakhiye", "e": "please have a seat (very polite)", "u": "تشریف رکھیے"},
+        {"id": "u1-40", "r": "aap ka bohat shukriya", "e": "thank you very much (formal)", "u": "آپ کا بہت شکریہ"},
+        {"id": "u1-41", "r": "agar zehmat na ho", "e": "if it's no trouble", "u": "اگر زحمت نہ ہو"},
+        {"id": "u1-42", "r": "ijaazat ho to ek sawaal poochoon?", "e": "may I ask a question?", "u": "اجازت ہو تو ایک سوال پوچھوں؟", "alt": ["ijazat ho to ek sawal puchun"]},
+        {"id": "u1-43", "r": "ji, bilkul", "e": "yes, absolutely", "u": "جی، بالکل"},
+        {"id": "u1-44", "r": "aap ki baat theek hai", "e": "you're right (lit. your point is right)", "u": "آپ کی بات ٹھیک ہے"},
+        {"id": "u1-45", "r": "woh abhi aa rahe hain", "e": "he is coming now (respectful)", "u": "وہ ابھی آ رہے ہیں", "note": "Plural verb for one senior person shows respect."},
+        {"id": "u1-46", "r": "Khan sahib meeting mein hain", "e": "Mr Khan is in a meeting", "u": "خان صاحب میٹنگ میں ہیں"},
+        {"id": "u1-47", "r": "phir milenge", "e": "see you again", "u": "پھر ملیں گے"},
+        {"id": "u1-48", "r": "ijaazat dijiye", "e": "please excuse me (polite way to take leave)", "u": "اجازت دیجیے", "alt": ["ijazat dijiye"]}
+      ]
+    },
+    {
+      "id": "u1l5",
+      "title": "Survival phrases",
+      "items": [
+        {"id": "u1-49", "r": "mujhe samajh nahi aaya", "e": "I didn't understand", "u": "مجھے سمجھ نہیں آیا", "alt": ["mujhe samjh nahi aya"]},
+        {"id": "u1-50", "r": "dobara boliye", "e": "please say it again", "u": "دوبارہ بولیے"},
+        {"id": "u1-51", "r": "aahista boliye", "e": "please speak slowly", "u": "آہستہ بولیے", "alt": ["ahista boliye"]},
+        {"id": "u1-52", "r": "is ka matlab kya hai?", "e": "what does this mean?", "u": "اس کا مطلب کیا ہے؟", "alt": ["iska matlab kya hai"]},
+        {"id": "u1-53", "r": "Urdu mein is ko kya kehte hain?", "e": "what do you call this in Urdu?", "u": "اردو میں اس کو کیا کہتے ہیں؟", "alt": ["urdu mein isko kya kehte hain"]},
+        {"id": "u1-54", "r": "kya aap English bolte hain?", "e": "do you speak English?", "u": "کیا آپ انگلش بولتے ہیں؟"},
+        {"id": "u1-55", "r": "main seekh raha hoon", "e": "I'm learning", "u": "میں سیکھ رہا ہوں", "v": "m"},
+        {"id": "u1-56", "r": "ek minute", "e": "one minute (just a moment)", "u": "ایک منٹ"},
+        {"id": "u1-57", "r": "mujhe nahi pata", "e": "I don't know", "u": "مجھے نہیں پتا"},
+        {"id": "u1-58", "r": "sahi", "e": "right / correct", "u": "صحیح", "alt": ["sahih"]},
+        {"id": "u1-59", "r": "ghalat", "e": "wrong", "u": "غلط", "alt": ["galat"]},
+        {"id": "u1-60", "r": "koi masla nahi", "e": "no problem", "u": "کوئی مسئلہ نہیں", "alt": ["koi masla nhi"]}
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u1d1",
+      "title": "First morning at the office",
+      "setting": "Your colleague Sana greets you on your first day.",
+      "me": "B",
+      "people": {"A": {"name": "Sana", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u1d1-1", "s": "A", "r": "Assalaam-o-alaikum!", "e": "Hello!", "u": "السلام علیکم!"},
+        {"id": "u1d1-2", "s": "B", "r": "Walaikum assalaam!", "e": "Hello!", "u": "وعلیکم السلام!"},
+        {"id": "u1d1-3", "s": "A", "r": "Aap kaise hain?", "e": "How are you?", "u": "آپ کیسے ہیں؟"},
+        {"id": "u1d1-4", "s": "B", "r": "Main theek hoon, shukriya. Aur aap?", "e": "I'm fine, thanks. And you?", "u": "میں ٹھیک ہوں، شکریہ۔ اور آپ؟"},
+        {"id": "u1d1-5", "s": "A", "r": "Main bhi theek hoon. Mera naam Sana hai.", "e": "I'm fine too. My name is Sana.", "u": "میں بھی ٹھیک ہوں۔ میرا نام ثنا ہے۔"},
+        {"id": "u1d1-6", "s": "B", "r": "Mera naam Ali hai. Aap se mil kar khushi hui.", "e": "My name is Ali. Pleased to meet you.", "u": "میرا نام علی ہے۔ آپ سے مل کر خوشی ہوئی۔"},
+        {"id": "u1d1-7", "s": "A", "r": "Mujhe bhi. Aap London se hain na?", "e": "Me too. You're from London, aren't you?", "u": "مجھے بھی۔ آپ لندن سے ہیں نا؟"},
+        {"id": "u1d1-8", "s": "B", "r": "Ji haan. Main yahan kaam ke liye aaya hoon.", "e": "Yes. I've come here for work.", "u": "جی ہاں۔ میں یہاں کام کے لیے آیا ہوں۔"}
+      ],
+      "questions": [
+        {"q": "What is the colleague's name?", "o": ["Sana", "Ayesha", "Ali"], "a": 0},
+        {"q": "Where is the visitor from?", "o": ["Karachi", "London", "Lahore"], "a": 1},
+        {"q": "Why has he come?", "o": ["For a wedding", "For work", "On holiday"], "a": 1}
+      ]
+    },
+    {
+      "id": "u1d2",
+      "title": "Meeting the senior partner",
+      "setting": "Mrs Siddiqui, a senior partner, welcomes you to her office.",
+      "me": "B",
+      "people": {"A": {"name": "Mrs Siddiqui", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u1d2-1", "s": "A", "r": "Assalaam-o-alaikum. Tashreef rakhiye.", "e": "Hello. Please have a seat.", "u": "السلام علیکم۔ تشریف رکھیے۔"},
+        {"id": "u1d2-2", "s": "B", "r": "Walaikum assalaam, ma'am. Bohat shukriya.", "e": "Hello, ma'am. Thank you very much.", "u": "وعلیکم السلام، میم۔ بہت شکریہ۔"},
+        {"id": "u1d2-3", "s": "A", "r": "Aap ka safar kaisa raha?", "e": "How was your journey?", "u": "آپ کا سفر کیسا رہا؟"},
+        {"id": "u1d2-4", "s": "B", "r": "Alhamdulillah, bohat accha raha.", "e": "Thank God, it went very well.", "u": "الحمدللہ، بہت اچھا رہا۔"},
+        {"id": "u1d2-5", "s": "A", "r": "Aap ko kisi cheez ki zaroorat ho to bataiye.", "e": "If you need anything, let me know.", "u": "آپ کو کسی چیز کی ضرورت ہو تو بتائیے۔"},
+        {"id": "u1d2-6", "s": "B", "r": "Ji, zaroor. Aap ka bohat shukriya.", "e": "Yes, certainly. Thank you very much.", "u": "جی، ضرور۔ آپ کا بہت شکریہ۔"}
+      ],
+      "questions": [
+        {"q": "What does Mrs Siddiqui first ask him to do?", "o": ["Sit down", "Wait outside", "Call her later"], "a": 0},
+        {"q": "What does she ask about?", "o": ["His family", "His journey", "His hotel"], "a": 1},
+        {"q": "What does she offer?", "o": ["Help if he needs anything", "A cup of tea", "A lift home"], "a": 0}
+      ]
+    }
+  ],
+  "situations": [
+    {"p": "A colleague says \"assalaam-o-alaikum\". How do you reply?", "a": "u1-02", "d": ["u1-12", "u1-13"]},
+    {"p": "Someone is speaking too fast for you.", "a": "u1-51", "d": ["u1-19", "u1-47"]},
+    {"p": "You didn't understand what was just said.", "a": "u1-49", "d": ["u1-28", "u1-21"]},
+    {"p": "You're leaving a meeting with a senior. Politely take your leave.", "a": "u1-48", "d": ["u1-39", "u1-56"]},
+    {"p": "Someone thanks you for a small favour.", "a": "u1-15", "d": ["u1-16", "u1-04"]},
+    {"p": "You accidentally bump into someone in the corridor.", "a": "u1-16", "d": ["u1-13", "u1-19"]},
+    {"p": "You'd like to ask a senior partner a question in a meeting.", "a": "u1-42", "d": ["u1-50", "u1-46"]}
+  ],
+  "guidebook": [
+    {"h": "The verb goes last", "t": "Urdu puts the verb at the end of the sentence, much like a German subordinate clause. **Main theek hoon** is literally \"I fine am\". Once you expect the verb at the end, sentences become much easier to follow.", "ex": ["u1-08", "u1-25"]},
+    {"h": "To be: hoon, hai, hain", "t": "**main hoon** (I am) · **yeh/woh hai** (he/she/it is) · **aap hain** (you are, polite) · **hum hain** (we are) · **woh hain** (they are, or he/she respectfully) · **tum ho** (you, friends). The verb **hai/hain** usually closes the sentence.", "ex": ["u1-29", "u1-30"]},
+    {"h": "Aap first", "t": "Like vous/Sie, **aap** is the respectful 'you' and always takes a plural verb: **aap kaise hain?** Use it with colleagues, elders and anyone you have just met. **Tum** (friends) comes in Unit 6.", "ex": ["u1-07", "u1-26"]},
+    {"h": "Ji: the magic word", "t": "**Ji** means 'yes', 'I'm listening', and with a rising tone 'pardon?'. It also softens names and titles: **Ali ji, khala ji**. **Ji haan** and **ji nahi** are the polite yes and no.", "ex": ["u1-03", "u1-20", "u1-04"]},
+    {"h": "Speaking about seniors", "t": "When talking about a senior person, use the plural verb even for one person: **Khan sahib meeting mein hain**, **woh aa rahe hain**. Add **sahib** (Mr) or **sahiba** (Mrs/Ms) after a surname. Address seniors as **sir/ma'am** or **janaab**.", "ex": ["u1-46", "u1-45"]},
+    {"h": "mera, meri, mere", "t": "'My' agrees with the thing owned, as with French mon/ma: **mera naam** (naam is masculine), **meri Urdu** (feminine), **mere bacche** (plural). The same pattern applies to **aap ka / aap ki / aap ke**.", "ex": ["u1-25", "u1-36"]},
+    {"h": "Speaking as a man", "t": "Verbs agree with the speaker's gender. You say **main aaya hoon**, **main bolta hoon**, **main seekh raha hoon**. A woman says **aayi**, **bolti**, **seekh rahi**. You'll hear both, so recognise them.", "ex": ["u1-33", "u1-35", "u1-55"]}
+  ]
+}

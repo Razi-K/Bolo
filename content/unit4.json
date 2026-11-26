@@ -1,0 +1,162 @@
+{
+  "id": "u4",
+  "n": 4,
+  "title": "Food & hospitality",
+  "goal": "Be a gracious guest, order food, accept and decline politely",
+  "color": "#E8890C",
+  "lessons": [
+    {
+      "id": "u4l1",
+      "title": "At the table",
+      "items": [
+        {"id": "u4-01", "r": "khana", "e": "food / meal", "u": "کھانا"},
+        {"id": "u4-02", "r": "paani", "e": "water", "u": "پانی", "alt": ["pani"]},
+        {"id": "u4-03", "r": "roti", "e": "flatbread", "u": "روٹی"},
+        {"id": "u4-04", "r": "chawal", "e": "rice", "u": "چاول"},
+        {"id": "u4-05", "r": "salan", "e": "curry", "u": "سالن"},
+        {"id": "u4-06", "r": "gosht", "e": "meat", "u": "گوشت"},
+        {"id": "u4-07", "r": "murghi", "e": "chicken", "u": "مرغی"},
+        {"id": "u4-08", "r": "daal", "e": "lentils", "u": "دال", "alt": ["dal"]},
+        {"id": "u4-09", "r": "sabzi", "e": "vegetables", "u": "سبزی"},
+        {"id": "u4-10", "r": "meetha", "e": "dessert / sweet", "u": "میٹھا"},
+        {"id": "u4-11", "r": "namak", "e": "salt", "u": "نمک"},
+        {"id": "u4-12", "r": "mirch", "e": "chilli / spice", "u": "مرچ"}
+      ]
+    },
+    {
+      "id": "u4l2",
+      "title": "Being a guest",
+      "items": [
+        {"id": "u4-13", "r": "khana lag gaya hai", "e": "the food is served", "u": "کھانا لگ گیا ہے"},
+        {"id": "u4-14", "r": "aaiye, khana khaiye", "e": "come, please eat", "u": "آئیے، کھانا کھائیے", "alt": ["aiye khana khaiye"]},
+        {"id": "u4-15", "r": "bismillah", "e": "in the name of God (said before eating)", "u": "بسم اللہ"},
+        {"id": "u4-16", "r": "bohat mazay ka khana hai", "e": "the food is delicious", "u": "بہت مزے کا کھانا ہے", "alt": ["bohat maze ka khana hai"]},
+        {"id": "u4-17", "r": "yeh kis ne banaya hai?", "e": "who made this?", "u": "یہ کس نے بنایا ہے؟"},
+        {"id": "u4-18", "r": "aap ne bohat takalluf kiya", "e": "you've gone to so much trouble", "u": "آپ نے بہت تکلف کیا", "note": "The classic guest's compliment to the host."},
+        {"id": "u4-19", "r": "thora aur lijiye", "e": "please have a little more", "u": "تھوڑا اور لیجیے", "alt": ["thoda aur lijiye"]},
+        {"id": "u4-20", "r": "bas, shukriya", "e": "that's enough, thank you", "u": "بس، شکریہ"},
+        {"id": "u4-21", "r": "mera pet bhar gaya", "e": "I'm full", "u": "میرا پیٹ بھر گیا"},
+        {"id": "u4-22", "r": "bas thora sa", "e": "just a little", "u": "بس تھوڑا سا", "alt": ["bas thoda sa"]},
+        {"id": "u4-23", "r": "takalluf na kijiye", "e": "please don't go to any trouble", "u": "تکلف نہ کیجیے"},
+        {"id": "u4-24", "r": "khana bohat lazeez tha", "e": "the meal was delicious", "u": "کھانا بہت لذیذ تھا", "alt": ["khana bohat laziz tha"]}
+      ]
+    },
+    {
+      "id": "u4l3",
+      "title": "Spice & preferences",
+      "items": [
+        {"id": "u4-25", "r": "mujhe zyada mirch pasand nahi", "e": "I don't like it too spicy", "u": "مجھے زیادہ مرچ پسند نہیں", "alt": ["mujhe ziyada mirch pasand nahi"]},
+        {"id": "u4-26", "r": "kya yeh tez hai?", "e": "is this spicy?", "u": "کیا یہ تیز ہے؟"},
+        {"id": "u4-27", "r": "mirch kam rakhiye", "e": "please keep the chilli low", "u": "مرچ کم رکھیے"},
+        {"id": "u4-28", "r": "mujhe biryani bohat pasand hai", "e": "I love biryani", "u": "مجھے بریانی بہت پسند ہے"},
+        {"id": "u4-29", "r": "mujhe bhook lagi hai", "e": "I'm hungry", "u": "مجھے بھوک لگی ہے", "alt": ["mujhe bhuk lagi hai"]},
+        {"id": "u4-30", "r": "mujhe pyaas lagi hai", "e": "I'm thirsty", "u": "مجھے پیاس لگی ہے", "alt": ["mujhe pyas lagi hai"]},
+        {"id": "u4-31", "r": "mujhe paani chahiye", "e": "I'd like some water", "u": "مجھے پانی چاہیے"},
+        {"id": "u4-32", "r": "aap kya khayenge?", "e": "what will you have (to eat)?", "u": "آپ کیا کھائیں گے؟", "alt": ["aap kya khaenge"]},
+        {"id": "u4-33", "r": "aap kya piyenge?", "e": "what will you have (to drink)?", "u": "آپ کیا پئیں گے؟", "alt": ["aap kya peeyenge"]},
+        {"id": "u4-34", "r": "main abhi kha raha hoon", "e": "I'm eating right now", "u": "میں ابھی کھا رہا ہوں", "v": "m"},
+        {"id": "u4-35", "r": "woh khana bana rahi hain", "e": "she is cooking (respectful)", "u": "وہ کھانا بنا رہی ہیں"},
+        {"id": "u4-36", "r": "main gosht nahi khata", "e": "I don't eat meat", "u": "میں گوشت نہیں کھاتا", "v": "m"}
+      ]
+    },
+    {
+      "id": "u4l4",
+      "title": "Ordering food",
+      "items": [
+        {"id": "u4-37", "r": "menu dikha dijiye", "e": "please show me the menu", "u": "مینو دکھا دیجیے"},
+        {"id": "u4-38", "r": "ek chai aur do samose", "e": "one tea and two samosas", "u": "ایک چائے اور دو سموسے"},
+        {"id": "u4-39", "r": "yeh kya hai?", "e": "what is this?", "u": "یہ کیا ہے؟"},
+        {"id": "u4-40", "r": "mujhe yeh chahiye", "e": "I'd like this", "u": "مجھے یہ چاہیے"},
+        {"id": "u4-41", "r": "bill le aaiye", "e": "please bring the bill", "u": "بل لے آئیے", "alt": ["bill le aiye"]},
+        {"id": "u4-42", "r": "kitna hua?", "e": "how much is it? (lit. how much did it come to?)", "u": "کتنا ہوا؟"},
+        {"id": "u4-43", "r": "paani ki bottle", "e": "a bottle of water", "u": "پانی کی بوتل"},
+        {"id": "u4-44", "r": "bina barf ke", "e": "without ice", "u": "بنا برف کے"},
+        {"id": "u4-45", "r": "pack kar dijiye", "e": "please pack it (to take away)", "u": "پیک کر دیجیے"},
+        {"id": "u4-46", "r": "yeh bohat lazeez hai", "e": "this is delicious", "u": "یہ بہت لذیذ ہے", "alt": ["yeh bohat laziz hai"]},
+        {"id": "u4-47", "r": "Burns Road ka khana mashhoor hai", "e": "Burns Road food is famous", "u": "برنس روڈ کا کھانا مشہور ہے", "note": "Burns Road is Karachi's famous old food street."}
+      ]
+    },
+    {
+      "id": "u4l5",
+      "title": "Visiting a home",
+      "items": [
+        {"id": "u4-48", "r": "aap ka ghar bohat khoobsurat hai", "e": "your home is very beautiful", "u": "آپ کا گھر بہت خوبصورت ہے", "alt": ["aap ka ghar bohat khubsurat hai"]},
+        {"id": "u4-49", "r": "main aap ke liye mithai laya hoon", "e": "I've brought sweets for you", "u": "میں آپ کے لیے مٹھائی لایا ہوں", "v": "m"},
+        {"id": "u4-50", "r": "aap ne kyun takleef ki?", "e": "you shouldn't have! (lit. why did you go to the trouble?)", "u": "آپ نے کیوں تکلیف کی؟", "note": "What a host says on receiving a gift."},
+        {"id": "u4-51", "r": "aap ki mehmaan nawaazi ka shukriya", "e": "thank you for your hospitality", "u": "آپ کی مہمان نوازی کا شکریہ", "alt": ["aap ki mehman nawazi ka shukriya"]},
+        {"id": "u4-52", "r": "joote utaar doon?", "e": "shall I take my shoes off?", "u": "جوتے اتار دوں؟", "alt": ["jootay utaar doon", "jute utar dun"]},
+        {"id": "u4-53", "r": "ghar walon ko salaam", "e": "regards to your family", "u": "گھر والوں کو سلام"},
+        {"id": "u4-54", "r": "ab mujhe chalna chahiye", "e": "I should go now", "u": "اب مجھے چلنا چاہیے"},
+        {"id": "u4-55", "r": "abhi to aaye hain!", "e": "but you've only just arrived!", "u": "ابھی تو آئے ہیں!"},
+        {"id": "u4-56", "r": "phir zaroor aaiyega", "e": "do come again", "u": "پھر ضرور آئیے گا", "alt": ["phir zaroor aaiye ga", "phir zarur aiyega"]},
+        {"id": "u4-57", "r": "zaroor, insha'Allah", "e": "certainly, God willing", "u": "ضرور، ان شاء اللہ", "alt": ["zaroor inshallah"]},
+        {"id": "u4-58", "r": "London aayein to zaroor miliye", "e": "if you come to London, do get in touch", "u": "لندن آئیں تو ضرور ملیے"}
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u4d1",
+      "title": "Dinner at a colleague's home",
+      "setting": "Your colleague's mother has cooked for you.",
+      "me": "B",
+      "people": {"A": {"name": "Aunty", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u4d1-1", "s": "A", "r": "Aaiye, aaiye! Khana lag gaya hai.", "e": "Come in, come in! The food is served.", "u": "آئیے، آئیے! کھانا لگ گیا ہے۔"},
+        {"id": "u4d1-2", "s": "B", "r": "Shukriya. Aap ne bohat takalluf kiya.", "e": "Thank you. You've gone to so much trouble.", "u": "شکریہ۔ آپ نے بہت تکلف کیا۔"},
+        {"id": "u4d1-3", "s": "A", "r": "Koi takalluf nahi. Yeh biryani lijiye.", "e": "No trouble at all. Have some biryani.", "u": "کوئی تکلف نہیں۔ یہ بریانی لیجیے۔"},
+        {"id": "u4d1-4", "s": "B", "r": "Wah, bohat mazay ki hai! Yeh aap ne banayi hai?", "e": "Wow, it's delicious! Did you make it?", "u": "واہ، بہت مزے کی ہے! یہ آپ نے بنائی ہے؟"},
+        {"id": "u4d1-5", "s": "A", "r": "Ji. Thora aur lijiye na!", "e": "Yes. Do have a little more!", "u": "جی۔ تھوڑا اور لیجیے نا!"},
+        {"id": "u4d1-6", "s": "B", "r": "Bas, shukriya. Mera pet bhar gaya.", "e": "That's enough, thank you. I'm full.", "u": "بس، شکریہ۔ میرا پیٹ بھر گیا۔"},
+        {"id": "u4d1-7", "s": "A", "r": "Arre, meetha to abhi baaqi hai!", "e": "Oh, but dessert is still to come!", "u": "ارے، میٹھا تو ابھی باقی ہے!"},
+        {"id": "u4d1-8", "s": "B", "r": "Accha, bas thora sa.", "e": "OK, just a little.", "u": "اچھا، بس تھوڑا سا۔"}
+      ],
+      "questions": [
+        {"q": "What does the host serve first?", "o": ["Biryani", "Daal", "Samosas"], "a": 0},
+        {"q": "Who made it?", "o": ["The host", "A restaurant", "Her daughter"], "a": 0},
+        {"q": "Why does he decline more?", "o": ["He's full", "It's too spicy", "He doesn't eat meat"], "a": 0},
+        {"q": "What is still to come?", "o": ["Dessert", "Tea", "Bread"], "a": 0}
+      ]
+    },
+    {
+      "id": "u4d2",
+      "title": "Ordering at a café",
+      "setting": "You order a snack at a café in Clifton.",
+      "me": "B",
+      "people": {"A": {"name": "Server", "g": "f"}, "B": {"name": "You", "g": "m"}},
+      "lines": [
+        {"id": "u4d2-1", "s": "A", "r": "Ji, kya laoon?", "e": "Yes, what can I bring you?", "u": "جی، کیا لاؤں؟"},
+        {"id": "u4d2-2", "s": "B", "r": "Ek chai aur do samose, meherbaani kar ke.", "e": "One tea and two samosas, please.", "u": "ایک چائے اور دو سموسے، مہربانی کر کے۔"},
+        {"id": "u4d2-3", "s": "A", "r": "Chai doodh patti ya normal?", "e": "Milky tea or normal?", "u": "چائے دودھ پتی یا نارمل؟"},
+        {"id": "u4d2-4", "s": "B", "r": "Doodh patti. Aur cheeni kam.", "e": "Milky. And less sugar.", "u": "دودھ پتی۔ اور چینی کم۔"},
+        {"id": "u4d2-5", "s": "A", "r": "Aur kuch?", "e": "Anything else?", "u": "اور کچھ؟"},
+        {"id": "u4d2-6", "s": "B", "r": "Bas, ek paani ki bottle. Bina barf ke.", "e": "Just a bottle of water. Without ice.", "u": "بس، ایک پانی کی بوتل۔ بنا برف کے۔"},
+        {"id": "u4d2-7", "s": "B", "r": "Bill le aaiye. Kitna hua?", "e": "Please bring the bill. How much is it?", "u": "بل لے آئیے۔ کتنا ہوا؟"},
+        {"id": "u4d2-8", "s": "A", "r": "Teen sau pachaas rupay.", "e": "Three hundred and fifty rupees.", "u": "تین سو پچاس روپے۔"}
+      ],
+      "questions": [
+        {"q": "What does he order?", "o": ["Tea and two samosas", "Coffee and cake", "Biryani"], "a": 0},
+        {"q": "How does he want the tea?", "o": ["Milky, less sugar", "Black", "With extra sugar"], "a": 0},
+        {"q": "How does he want the water?", "o": ["Without ice", "With ice", "Hot"], "a": 0},
+        {"q": "How much is the bill?", "o": ["Rs 150", "Rs 350", "Rs 500"], "a": 1}
+      ]
+    }
+  ],
+  "situations": [
+    {"p": "The host offers you more food, but you're full.", "a": "u4-21", "d": ["u4-19", "u4-29"]},
+    {"p": "You arrive at a colleague's home with a box of sweets.", "a": "u4-49", "d": ["u4-41", "u4-39"]},
+    {"p": "Compliment the host's cooking after the meal.", "a": "u4-24", "d": ["u4-26", "u4-42"]},
+    {"p": "You'd like your food less spicy.", "a": "u4-27", "d": ["u4-11", "u4-45"]},
+    {"p": "Thank your hosts for their hospitality as you leave.", "a": "u4-51", "d": ["u4-55", "u4-37"]},
+    {"p": "Ask the waiter for the bill.", "a": "u4-41", "d": ["u4-15", "u4-22"]},
+    {"p": "The host insists you have more. Accept a small amount.", "a": "u4-22", "d": ["u4-54", "u4-36"]}
+  ],
+  "guidebook": [
+    {"h": "chahiye: need and want", "t": "**Mujhe X chahiye** = I need/would like X. Like the 'liking' pattern, the person goes in the dative (**mujhe**, **aap ko**). It is the politest way to ask for things: **mujhe paani chahiye**.", "ex": ["u4-31", "u4-40"]},
+    {"h": "Continuous: raha, rahi, rahe", "t": "For actions in progress: stem + **raha/rahi/rahe** + to be. **Main kha raha hoon** (I'm eating), **woh khana bana rahi hain** (she is cooking; plural for respect). The ending agrees with the subject.", "ex": ["u4-34", "u4-35"]},
+    {"h": "Hospitality rituals", "t": "Expect to be offered more food several times. Declining once is politeness, not refusal; say **bas, shukriya** with a hand on your heart. Praise the food (**bohat lazeez!**), compliment the host's **takalluf** (effort), and bring **mithai** (sweets) when visiting.", "ex": ["u4-20", "u4-18", "u4-49"]},
+    {"h": "Feelings that happen to you", "t": "Hunger and thirst 'attach' to you: **mujhe bhook lagi hai** (hunger has struck me). The verb agrees with the feeling: **bhook** and **pyaas** are feminine, so **lagi**.", "ex": ["u4-29", "u4-30"]},
+    {"h": "For, without", "t": "**ke liye** = for (**aap ke liye**), **ke baghair** or **bina … ke** = without (**bina barf ke**, **cheeni ke baghair**).", "ex": ["u4-44", "u4-49"]},
+    {"h": "Polite offers: -enge", "t": "Hosts use the polite future to offer: **aap kya khayenge?** (what will you eat?), **chai piyenge?** (will you have tea?). Answer **ji, zaroor** or **bas, shukriya**.", "ex": ["u4-32", "u4-33"]}
+  ]
+}
