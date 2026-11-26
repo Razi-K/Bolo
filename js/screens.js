@@ -95,7 +95,12 @@ export function go(tab) {
   const m = main();
   m.replaceChildren();
   m.scrollTop = 0;
-  ({ learn: renderLearn, practice: renderPractice, phrasebook: renderPhrasebook, profile: renderProfile }[tab] || renderLearn)(m);
+  try {
+    ({ learn: renderLearn, practice: renderPractice, phrasebook: renderPhrasebook, profile: renderProfile }[tab] || renderLearn)(m);
+  } catch (e) {
+    console.error(e);
+    m.append(h('div.empty', h('p', 'Something went wrong showing this screen.'), h('p.muted.small', String(e && e.message || e))));
+  }
 }
 export const refresh = () => go(currentTab);
 

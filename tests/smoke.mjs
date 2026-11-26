@@ -8,6 +8,14 @@ const SHOTS = process.env.SHOTS || '';
 const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
 const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, permissions: ['microphone'] });
 const page = await ctx.newPage();
+// Mimic Safari: reject element names Chrome now tolerates (e.g. 'div#id')
+await page.addInitScript(() => {
+  const orig = Document.prototype.createElement;
+  Document.prototype.createElement = function (name, ...rest) {
+    if (!/^[a-zA-Z][a-zA-Z0-9-]*$/.test(name)) throw new DOMException(`Invalid element name: ${name}`, 'InvalidCharacterError');
+    return orig.call(this, name, ...rest);
+  };
+});
 const errors = [];
 page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
 page.on('console', (m) => { if (m.type() === 'error') errors.push('console: ' + m.text()); });

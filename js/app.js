@@ -66,7 +66,13 @@ function registerSW() {
     const d = e.data || {};
     if (d.type === 'audio-progress') setOfflineProgress({ total: d.total, cached: d.cached, done: d.done });
   });
-  navigator.serviceWorker.addEventListener('controllerchange', () => requestAudioCache());
+  // When a new version takes over, reload once so the latest code runs (not mid-lesson)
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController && !reloaded && !document.body.classList.contains('in-lesson')) { reloaded = true; location.reload(); return; }
+    requestAudioCache();
+  });
 }
 
 window.addEventListener('hashchange', () => {
