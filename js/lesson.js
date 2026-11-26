@@ -477,7 +477,7 @@ export function runSession(session, { onDone, onQuit }) {
   const updateProgress = () => {
     const pct = (doneCount / (doneCount + queue.length + (current ? 1 : 0))) * 100;
     progressFill.style.width = Math.max(3, pct) + '%';
-    combo.textContent = streak >= 3 ? `${streak} IN A ROW` : '';
+    combo.textContent = streak >= 3 ? `COMBO ×${streak}` : '';
   };
 
   const leave = () => { leaveHooks.forEach((f) => f()); leaveHooks = []; stopAudio(); };

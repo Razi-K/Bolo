@@ -68,7 +68,7 @@ export function renderTopBar() {
     h('button.tb-stat.streak' + (s.streak.lastDay === dayKey() ? '.lit' : ''), { type: 'button', onclick: () => showStreakInfo() }, icon('flame'), h('span', String(s.streak.count))),
     h('button.tb-stat.gems', { type: 'button', onclick: () => go('profile') }, icon('gem'), h('span', String(s.gems))),
     h('button.tb-goal', { type: 'button', 'aria-label': 'Daily goal', onclick: () => toast(`Today: ${todayXP()} / ${goal()} XP`) ,
-      html: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="14" fill="none" stroke="#e5e5e5" stroke-width="5"/><circle cx="18" cy="18" r="14" fill="none" stroke="${pct >= 1 ? '#F5A524' : '#0FA3A3'}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - pct)}" transform="rotate(-90 18 18)"/><text x="18" y="22" text-anchor="middle" font-size="10" font-weight="800" fill="#4b4b4b">${pct >= 1 ? '✓' : Math.round(pct * 100) + '%'}</text></svg>` }),
+      html: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="14" fill="none" stroke="#E3E6EA" stroke-width="5"/><circle cx="18" cy="18" r="14" fill="none" stroke="${pct >= 1 ? '#F5A524' : '#0FA3A3'}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - pct)}" transform="rotate(-90 18 18)"/><text x="18" y="22" text-anchor="middle" font-size="10" font-weight="800" fill="#2F3437">${pct >= 1 ? '✓' : Math.round(pct * 100) + '%'}</text></svg>` }),
   );
 }
 
@@ -115,7 +115,7 @@ function renderLearn(m) {
 
   for (const u of course.units) {
     const unlocked = unitUnlocked(u);
-    const header = h('div.unit-head', { style: { background: unlocked ? u.color : '#AFAFAF' } },
+    const header = h('div.unit-head', { style: { background: unlocked ? u.color : '#A7AEB6' } },
       h('div.unit-text', h('div.unit-n', `Unit ${u.n}`), h('div.unit-title', u.title)),
       h('button.guide-btn', { type: 'button', 'aria-label': 'Guidebook', onclick: () => openGuidebook(u) }, icon('book')));
     const path = h('div.path');
@@ -148,7 +148,7 @@ function renderLearn(m) {
   }
   // Phase 2 preview
   m.append(h('section.unit.upcoming',
-    h('div.unit-head', { style: { background: '#AFAFAF' } }, h('div.unit-text', h('div.unit-n', 'After your trip'), h('div.unit-title', 'Phase 2: towards A2–B1'))),
+    h('div.unit-head', { style: { background: '#A7AEB6' } }, h('div.unit-text', h('div.unit-n', 'After your trip'), h('div.unit-title', 'Phase 2: towards A2–B1'))),
     h('div.upcoming-list', course.upcoming.map((x) => h('div.upcoming-item', h('b', `Unit ${x.n}: ${x.title}`), h('div.muted', x.goal))))));
   // scroll current node into view
   setTimeout(() => { const c = $('.node.current'); if (c) c.scrollIntoView({ block: 'center' }); }, 30);

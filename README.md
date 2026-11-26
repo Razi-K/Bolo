@@ -2,7 +2,7 @@
 
 An offline-first, speaking-first Urdu course for iPhone (Progressive Web App). Original branding, mascot and content.
 
-**Live app:** https://razi-k.github.io/bolo/
+**Live app:** https://razi-k.github.io/Bolo/
 
 ## Using it on iPhone
 1. Open the link above in **Safari** (it must be Safari, not Chrome).
